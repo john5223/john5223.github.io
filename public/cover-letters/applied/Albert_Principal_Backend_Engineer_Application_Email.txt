@@ -1,0 +1,50 @@
+APPLIED 
+
+
+Subject: Principal / Distinguished Engineer, Consumer Products — John Curran
+
+Dear Albert Hiring Team,
+
+I’m applying for the principal engineering track focused on building net-new consumer products. Albert’s emphasis on small, senior-heavy teams and end-to-end ownership appeals to me: I enjoy turning an idea into a working product and staying close to the engineering details through delivery.
+
+I’m a senior software and platform engineer with 14+ years of experience across production applications and distributed systems. A project especially relevant to Albert is my independent candlestick-pattern analysis and trading-reporting application, which I built end to end. Its Flask API and PostgreSQL data model support historical pattern scoring and symbol- and industry-level analysis; Celery workers backed by Redis collect market data and run parallel analyses. The reporting app brings the results together with pattern-hit charts, news, and analyst ratings, and includes a candidate-review workflow with per-symbol charts and generated order text for MetaTrader and thinkorswim. At Showroom Logic, I also led production Flask and Django backend development and built distributed ETL and reporting systems. This work has kept me hands-on across product workflows, APIs, data processing, and user-facing features.
+
+I’m drawn to the chance to build useful financial products for consumers, and to Albert’s combination of technology and human guidance. I’d bring a builder’s mindset, strong Python/PostgreSQL experience, React experience, and a focus on making sound architecture choices while shipping useful, maintainable software.
+
+My resume is attached. More about my work is available at https://john5223.github.io and https://github.com/john5223. The market-analysis project is at https://john5223.github.io/patterns. I’d welcome a conversation about how I could help take Albert’s next consumer product from concept to launch.
+
+Thank you for your time,
+
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Original job post
+
+Albert — Principal Backend Engineer
+
+Albert is a financial service that automates finances and pairs technology with human guidance. It offers automatic saving and investing, overdraft avoidance, savings discovery, bill analysis, and financial guidance. The company described itself as an LA-based startup with more than 11 million users.
+
+About the role: Principal Backend Engineers own projects and products from ideation through rollout and ongoing operation, producing high-quality code and finely tuned platform components.
+
+What they value:
+- Ownership of platform components and scalable distributed systems.
+- Architecture that anticipates product needs.
+- Organization across company layers, prioritization aligned with business value, and collaborative execution.
+
+Responsibilities:
+- Own backend infrastructure, service communication, frameworks, and asynchronous tasking.
+- Produce clean, tested, documented, maintainable code.
+- Improve, optimize, troubleshoot, test, and maintain the codebase; deliver new features.
+- Improve engineering processes and standards, collaborate across functions, and monitor system performance.
+
+Requirements:
+- 8+ years of backend or full-stack engineering, preferably at technology startups.
+- Bachelor’s degree; graduate degree is a plus.
+- Experience with an OOP language such as Python, Java, or Ruby; Django, Celery, Postgres, Redis, RabbitMQ, Heroku, AWS, and Linux.
+- Event- or domain-driven design is a plus.
+
+Remote U.S. work was allowed, except the company was not hiring in Colorado. Benefits included salary, equity, insurance, meals, wellness stipend, and 401(k) match.
+
+The listing is now marked no longer available and is not accepting applications: https://startup.jobs/principal-backend-engineer-meetalbert-3053678

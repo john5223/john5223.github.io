@@ -1,0 +1,31 @@
+APPLIED
+
+
+To: andrew.gunsch@reddit.com
+Subject: Staff Software Engineer, Developer Ecosystem — John Curran
+
+Hi Andrew,
+
+I saw your Hacker News post about Reddit’s Developer Platform opening and would be interested in being considered for the Staff Software Engineer, Developer Ecosystem role.
+
+I’m a senior software and platform engineer with 14+ years of experience building APIs, backend services, distributed data pipelines, and user-facing products. My recent work includes Python/Go service integrations and React admin workflows; earlier, I led Flask and Django backend development and built a distributed hosting platform for thousands of dealer websites. I’ve worked with PostgreSQL, Redis, Kafka, Kubernetes, and GitHub Actions, and I use GitHub Copilot in my day-to-day development. I’m drawn to the role’s mix of platform engineering, developer experience, and hands-on product delivery.
+
+My resume is available at https://john5223.github.io/JohnCurranJr-Resume-2026.pdf. Portfolio: https://john5223.github.io. GitHub: https://github.com/john5223. If you think there may be a fit, I’d appreciate being routed to the appropriate opening.
+
+Thanks,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Original job post
+
+Reddit — Senior and Staff Full-Stack Engineers
+
+The poster, an engineer on Reddit’s Developer Platform team, said the team was hiring for interesting scale and infrastructure problems, developer experience, and creative ways for third-party developers to modify Reddit. The team described its work as autonomous, collaborative, and high ownership.
+
+The post linked the Staff Software Engineer, Developer Ecosystem role and invited interested candidates to email Andrew Gunsch to be routed to that or other openings.
+
+Application: Official role page: https://job-boards.greenhouse.io/reddit/jobs/8180636. HN contact: andrew.gunsch@reddit.com.
+
+Source: Hacker News “Who is Hiring?” November 2026 post.

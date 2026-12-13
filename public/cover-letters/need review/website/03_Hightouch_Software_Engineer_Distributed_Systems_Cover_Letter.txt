@@ -1,0 +1,24 @@
+Software Engineer, Distributed Systems — Hightouch
+
+Dear Hightouch team,
+
+I’m drawn to the Distributed Systems role’s combination of data movement, performance work, and operational ownership. My experience includes building distributed ETL and scheduled workflows, supporting event pipelines into PostgreSQL/Kafka/Snowflake, and troubleshooting production Python/Go services with on-call participation. I’ve also worked across AWS, GCP, and Azure environments and migrated production services between cloud and orchestration platforms. These experiences give me a practical foundation for sync reliability and distributed systems; I would be candid that I have not operated Hightouch-scale multi-region sync or millions-QPS personalization systems, and would be ready to learn the specifics of your architecture.
+
+Best,
+John Curran
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+---
+
+Gap analysis — review only; do not include in the application
+
+- Direct/adjacent fit: Python/backend, APIs, distributed ETL, Kafka pipelines, production debugging/on-call, and multiple cloud environments are documented.
+- Gaps: No documented syncing engine processing terabytes/day, multi-region data-residency architecture, or low-latency caching service at millions of QPS. The posting accepts varied experience paths but expects high-scale distributed-systems comfort or fast growth into it. Avoid claiming multi-region platform ownership based only on multi-cloud experience.
+- Application: current employer page lists Remote (North America), $180K–$400K base plus equity, and an embedded Apply route. HN’s general multi-role post is the discovery source; this is the current role-specific listing.
+
+Original HN post — reference only (short excerpt; complete factual summary follows) “Hightouch is building an AI platform for marketing and growth teams… solving some complex distributed systems and real-time streaming systems problems…” Source: https://news.ycombinator.com/item?id=50718533
+
+Full post details, paraphrased — reference only: Hightouch says it is hiring full-time for multiple roles remotely in the U.S. or Canada, with a broad posted compensation range of $180K–$400K plus equity. It describes an AI platform for marketing and growth teams whose agentic products help marketers plan, design, and ship campaigns. Its foundation includes integrations with warehouses such as Snowflake and Databricks and complex distributed and real-time streaming systems. The company says it has doubled ARR over the past year and intends to repeat that growth. The post links to an AI software-engineer role, an AI engineering-manager role, product-manager roles, and the general open-positions page. The current role-specific Distributed Systems posting is linked at the top of this draft and should govern application details.

@@ -1,0 +1,29 @@
+To: karla.mejia@govstar.us
+Subject: Hacker News — Data Engineer
+
+Hello Karla,
+
+I’m interested in the Data Engineer opening. I have 14+ years of experience building and operating Python backend services, PostgreSQL applications, APIs, and data pipelines. At JumpCloud, I managed event pipelines into PostgreSQL, Kafka, and Snowflake and supported production incidents. At Showroom Logic, I built distributed ETL and reporting systems with Python, SQLAlchemy, MySQL, and PostgreSQL. My platform work also includes Docker, Kubernetes, Terraform, CI/CD, cloud infrastructure, monitoring, and troubleshooting.
+
+I’m interested in the operational side of the role as well as pipeline development: maintaining scheduled data workflows, validating data quality, diagnosing failures, and documenting recovery and reliability improvements. My experience includes Python/SQL, ETL, production operations, and relational databases; Databricks, Qlik, and your specific national-security data platform are not established in my background.
+
+I found the opening through Hacker News. I’ve attached my résumé and included my GitHub profile below.
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Review notes — do not send below this line
+
+- **HN post:** https://news.ycombinator.com/item?id=50716606
+- **Employer posting:** https://jobs.govstar.us/jobs/data-engineer-21
+- **Checked:** December 9, 2026. Employer page is live and says remote. HN explicitly invites résumé and GitHub by email to karla.mejia@govstar.us and requests “Hacker News” and “Data Engineer” in the subject. Pay is not disclosed.
+- **Must confirm before sending:** the role requires U.S. citizenship, a U.S. residence in Eastern or Central time, a relevant bachelor’s degree, and ability to obtain a DHS Public Trust. It also has early and rotational weekend/federal-holiday coverage. These are personal/legal/schedule matters; this draft makes no eligibility claim.
+- **Requirements discrepancy:** the HN post says 7+ years; the current employer page says bachelor’s degree and 3+ years. Confirm the schedule and requirements with recruiting if needed.
+- **Fit gaps:** Python, SQL/PostgreSQL, ETL, cloud, production operations and pipeline troubleshooting are direct/adjacent strengths. Data warehouse administration, backups/restores and user permissions are relevant but should be backed by concrete examples; Databricks/Snowflake/MuleSoft/LLM-agent operations are not established.

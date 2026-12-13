@@ -1,0 +1,37 @@
+To: careers@markerlearning.com
+Subject: Senior Full-Stack Engineer — John Curran
+
+Hello Marker Learning team,
+
+I’m interested in the Senior Full-Stack Engineer role. I’m a senior software and platform engineer with 14+ years of experience building production web products, backend APIs, and data workflows. Marker Learning’s assessment platform stands out to me because it combines user-facing experiences with the reliable data and application systems behind them.
+
+Most recently, at LEXSO, I delivered React administration workflows integrated with Python services and APIs. I also implemented secure service integrations, authentication and authorization controls, and CI/CD and Docker deployment workflows. At Red Knight, I deployed disconnected Kubernetes platforms and contributed to application deployment tooling and CI/CD workflows. At ManTech, I developed and automated infrastructure and testing workflows, configured lab networks and packet-capture systems, and supported a 50-plus-server Air Force research environment. Earlier, at Showroom Logic, I led Flask and Django backend development, built SQL-backed reporting interfaces, and helped develop a distributed platform serving thousands of dealer websites. I also built an independent market-analysis application with a Flask API, PostgreSQL data model, and Celery/Redis workers, including charting and candidate-review workflows. My stack includes Python, JavaScript/React, PostgreSQL, MySQL, AWS, Docker, and Kubernetes. React is my strongest direct frontend evidence; I would bring that foundation while ramping up on your TypeScript and Next.js conventions.
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+Market analysis: https://john5223.github.io/patterns
+
+I’d welcome a conversation about how my experience building production applications and data-backed workflows could support Marker’s student and clinician experiences.
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Original job post
+
+Marker Learning | Senior Full-Stack Engineer (Frontend-Leaning) | Full-time | Remote, US only | $180k–$200k | https://www.markerlearning.com/
+
+We’re building the Marker Method, a digital assessment platform that helps clinicians understand how students learn. It brings together interactive assessments, automated scoring, and tools for interpreting results. Our norming study is underway, and we’re building toward launch.
+
+We’re looking for a frontend-leaning full-stack engineer to join our small engineering team. You’ll build student-facing assessment experiences and clinician tools, with ownership across the frontend and the systems behind it.
+
+Strong TypeScript, React, and Next.js experience is especially relevant. We care about product judgment, thoughtful UI, and the ability to take an ambiguous problem through to working software. You should be comfortable working independently, making sensible technical decisions, and writing code every day.
+
+If you enjoy getting the details right on software that students and clinicians actually use, we’d love to talk.
+
+Apply: careers@markerlearning.com with a résumé or LinkedIn profile and a little about something you’ve built.
+
+Source: https://news.ycombinator.com/item?id=50350981

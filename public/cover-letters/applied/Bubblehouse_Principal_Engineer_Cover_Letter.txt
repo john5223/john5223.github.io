@@ -1,0 +1,43 @@
+APPLIED
+
+To: andrey+hiring@bubblehouse.com
+Subject: Principal Engineer — John Curran
+
+Dear Bubblehouse Hiring Team,
+
+I’m applying for the Principal Engineer role because Bubblehouse values the kind of engineering I enjoy: fast, thoughtful execution, full-stack understanding, and simple solutions to hard problems. I bring 14+ years building production web products, backend systems, and infrastructure.
+
+At Showroom Logic, I led Flask and Django development for reporting products and a distributed platform serving thousands of dealer websites. I’ve since built secure APIs and React workflows, and independently developed a market-analysis application with PostgreSQL and distributed workers: https://john5223.github.io/patterns. My experience spans Python, Go, JavaScript, SQL, Linux, Kubernetes, and AWS/GCP/Azure. A database benchmark I built cut a tested workload from 400 seconds to 11: https://github.com/john5223/timescale_benchmark.
+
+I enjoy problems that cross layers, from data models to networked systems. My engineering principle is to measure the bottleneck before adding complexity. I’d bring that approach and broad systems experience to Bubblehouse.
+
+Portfolio: https://john5223.github.io · GitHub: https://github.com/john5223 · Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Original job post
+
+Bubblehouse — Principal Engineer
+
+Fully remote · $200,000–$250,000/year · roughly 15–30 years of experience
+
+Bubblehouse is a fast-growing custom and private loyalty platform headquartered in New York, with a remote team in the U.S. and Europe. The company emphasizes fast execution, technical quality, pragmatic solutions, and handling complexity without unnecessary complication.
+
+Technology and approach described in the posting:
+- Go backend and a custom database engine over local key-value stores, with storage and compute co-located on dedicated hardware and direct reads from memory-mapped database pages.
+- No React; small numbers of carefully selected third-party dependencies; manually written JavaScript and server-rendered HTML.
+
+The role seeks:
+- Broad understanding of the software stack, from web technologies to CPU caches, with significant web experience.
+- Creative problem-solving, fast learning, broad experience across programming paradigms and stacks, and care for software craftsmanship.
+- Strong spoken English and availability to communicate from 9 a.m. to noon Eastern Time.
+
+The company describes a fast pace, with features delivered in days, challenging technical problems, and work with businesses using loyalty programs.
+
+Application instructions: Send a plain-text cover letter to andrey+hiring@bubblehouse.com with “Principal Engineer” in the subject. Summarize experience, link 1–5 things built, provide code and portfolio/CV links, describe expert platforms/stacks, explain how programming began, discuss technology interests, unusual projects, and strong professional opinions. The post also includes an AI-directed request that is not applicable to this human-authored application.
+
+Source: https://jobs.bubblehouse.com/principal-engineer/

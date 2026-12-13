@@ -1,0 +1,17 @@
+Cover Letter
+
+Subject: Senior Software / Platform Engineer — John Curran
+
+Dear Hiring Manager,
+
+I’m interested in opportunities where I can combine software engineering with hands-on platform and systems work. I’m a senior platform and software engineer with more than 14 years of experience building production applications, cloud infrastructure, Kubernetes platforms, and networked systems. I bring a practical, cross-layer perspective—from backend services and automation to Linux, networking, and production troubleshooting.
+
+At ManTech, I supported the Air Force Research Laboratory CVAH program in a lab of more than 50 servers and built 10 deployable interceptor kits with 7–10 servers each. I deployed Zeek, Suricata, and Arkime in Kubernetes/CRI-O; automated hardware discovery, PXE boot, and power control; and configured Cisco and Dell switches, packet-broker routing, pfSense, and DNS. I also configured OpenVPN/IPsec access for remote sensors, built a 10 Gb/s traffic-generation solution, and measured packet-capture throughput of 6 Gb/s. This experience strengthened my ability to troubleshoot systems across hosts, networks, and infrastructure.
+
+At BrainGu, supporting Air Force LevelUP, I deployed Platform One’s RKE2/Big Bang Kubernetes platform into Cloud One (AWS GovCloud), using Terraform and GitOps to manage supporting infrastructure and integrating CSI storage for application teams across staging, test, and production. At Red Knight, I helped build a next-generation IDS platform for offline deployments. I deployed RKE2 clusters and services with Helm, Flux, and Argo CD; built CI pipelines and Zarf packages for disconnected environments; and automated bare-metal provisioning with MAAS, PXE, and Packer. In other roles, I’ve built secure service integrations and admin workflows, developed and operated backend APIs and distributed data pipelines, and supported services across AWS, GCP, and Azure. I work with Python and Go and value maintainable software, thoughtful automation, and close collaboration across engineering and operations.
+
+I also build software independently, including a candlestick-pattern analysis and reporting application with a Flask API and distributed Celery/Redis workers: https://john5223.github.io/patterns. My resume is attached, and more about my work is available at https://john5223.github.io and https://github.com/john5223.
+
+I’d welcome the opportunity to discuss how my software, platform, and systems experience could contribute to your team. Thank you for your consideration.
+
+Best, John Curran [curran736@gmail.com](mailto:curran736@gmail.com)

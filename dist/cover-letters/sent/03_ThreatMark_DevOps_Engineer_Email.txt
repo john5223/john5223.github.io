@@ -1,0 +1,55 @@
+To: career@threatmark.com
+Subject: HN Who's Hiring — DevOps Engineer — John Curran
+
+Hello Krystof,
+
+I’m interested in the DevOps Engineer role at ThreatMark. I’m a senior platform and software engineer with 14+ years of experience building and operating cloud and Kubernetes environments, automating deployments, and troubleshooting production systems. ThreatMark’s combination of real-time data processing and security-sensitive services is especially interesting to me.
+
+At BrainGu, I managed AWS infrastructure with Terraform and GitOps and supported application teams deploying across Kubernetes environments. At Red Knight, I deployed and troubleshot RKE2 clusters and services, built CI/CD workflows, and automated bare-metal provisioning. At ManTech, I supported a large research lab, configured network and traffic-capture infrastructure, and tested intrusion-detection deployments. My operational toolkit includes Kubernetes, Terraform, AWS, GitHub/GitLab CI, Ansible, Grafana, Loki, and Linux. I have used Terraform and AWS, but I would be glad to learn more about the specific infrastructure-as-code and operational needs of this role.
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+I found the role through Hacker News and would welcome a conversation about the DevOps team’s AWS environment and reliability priorities.
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Original job post
+
+ThreatMark | Security, Machine Learning | REMOTE(World) / Brno, Czech Republic | Equity
+
+ThreatMark protects >60M end users from finacial fraud and saves > $1.2M every day in losses.
+
+We are working with banks in EU and US to protect their end users.
+
+We develop large-behavioral models that recognizes returning users by their mouse movements, keystroke timings and sensoric data (accelerometer, gyroscope).
+
+We detect cyberthreats (e.g. malware, phishing, scraping) by exploiting browsers/sandboxes of devices.
+
+We manage ~PB scale of data and provide realtime scoring in milliseconds driving authentication/authorization flow (2nd factor).
+
+Stack: [python, typescript, rust], [redis, postgresql], [aws, terraform] ...
+
+We are looking for exceptional engineers to build with us and be part of the success:
+
+- Backend Engineer [rust, python] - low-latency stream processing engine, rewrite python microservices to rust, build new detection features
+- DevOps Engineer (IaaC in AWS)
+- DevSecOps Engineer
+- AI Tech Lead (loops & graphs guru, real ML background)
+- Security Researcher/Engineer
+- Product Manager [USA]
+- Fraud Detection Specialist
+- Partner Manager
+
+If you are interested, please email us @ career@threatmark.com with subject "HN Who's Hiring"
+
+If you don't find the right role here or at https://www.threatmark.com/careers/, write us anyway if you believe you can be good fit :)
+
+Krystof Hilar, Co-Founder & CTO
+
+Source: https://news.ycombinator.com/item?id=50353951

@@ -1,0 +1,36 @@
+APPLIED
+
+
+
+To: jobs@relevant.healthcare
+Subject: Lead Engineer
+
+Hello Relevant team,
+
+I’m applying for the Lead Engineer role. I’m a hands-on software and platform engineer with 14+ years of experience building production APIs, data systems, and user-facing products. Relevant’s focus on practical tools for community health centers, close collaboration with users, and thoughtful engineering in service of health equity is compelling to me.
+
+At Showroom Logic, I led Flask and Django backend development and built distributed ETL and reporting systems that turned complex source data into useful operational reports. More recently, I’ve delivered secure Python services, API integrations, and React administration workflows. I’ve also worked with Go, PostgreSQL, Kafka, Kubernetes, cloud infrastructure, and production operations. I’m comfortable owning a domain problem from understanding the users and data through implementation, testing, and ongoing support, and I value clear technical writing and maintainable systems.
+
+My strongest experience is in Python and Go rather than Rails, and I have not worked directly in community-health analytics. I would bring a willingness to learn the domain from clinicians and health-center staff, along with experience building data-intensive products and solving operational problems with users in mind.
+
+My resume is attached. GitHub: https://github.com/john5223. Portfolio: https://john5223.github.io. I found the role through Hacker News’ November 2026 hiring post. I’ve included the requested phrase: giraffe thermos.
+
+I’d welcome a conversation about how I could contribute to Relevant’s product and engineering team.
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Original job post
+
+Relevant Healthcare — Lead Engineer | Remote (U.S./Canada) | Full-time
+
+Relevant builds an analytics platform and provides data consulting for community health centers. The company describes itself as a small, bootstrapped, profitable team supporting health centers with a modern stack including Rails, TypeScript, Go, React, GraphQL, and D3.
+
+The Lead Engineer role combines product and technical leadership: ship software, understand health-center workflows, shape architecture and code quality, mentor teammates, and help decide how to responsibly apply AI. Relevant values autonomy, user contact, careful communication, and practical impact for underserved communities.
+
+Application: Email jobs@relevant.healthcare with subject “Lead Engineer.” Attach a résumé, include a professional link (such as GitHub or a blog), say where you found the role, and include the phrase “giraffe thermos.”
+
+Source: Hacker News “Who is Hiring?” November 2026 post and https://relevant.healthcare/jobs/lead-engineer/

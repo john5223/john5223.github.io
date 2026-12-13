@@ -1,0 +1,34 @@
+To: vlad.korobov@antithesis.com
+Subject: Design Engineer — John Curran
+
+Hello Vlad,
+
+I’m interested in the Design Engineer opening at Antithesis. I’m a software engineer with 14+ years of experience building production web applications and backend services, with recent hands-on work delivering React administration workflows and API integrations. Antithesis’s focus on making complex software-verification capabilities accessible through thoughtful interfaces is compelling to me.
+
+My product experience includes building web applications at LEXSO and delivering React workflows for device and settings management in recent platform work. I’ve worked with JavaScript, React, Python APIs, and SQL-backed services, and I’m comfortable collaborating across product and engineering to carry a feature from an ambiguous requirement through implementation and support. I also built an independent market-analysis and reporting application with a Flask API, PostgreSQL data model, and distributed Celery/Redis workers, including charting and candidate-review workflows. I want to be transparent that my background is stronger in product/full-stack engineering than in dedicated visual or design-system engineering; I’d be happy to share examples so you can assess the fit.
+
+Work samples and background:
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+Market analysis: https://john5223.github.io/patterns
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Original job post
+
+Antithesis | Washington, DC, London | Remote or In Office (US, UK) | Design Engineer
+
+We create an expert system that verifies software and becomes an essential part of agentic workflows. https://antithesis.com/
+
+I’m Vlad, Director of Product Design, engineer, and manager. I’m looking for a design engineer to help build our design system https://anta.design, improve the UI of our apps, and improve AI’s ability to generate high-quality interfaces.
+
+Send me a link to your website (it doesn’t have to be perfect; I just want to see what you’ve worked on). vlad.korobov@antithesis.com
+
+There are other open roles, including SF: https://antithesis.com/company/careers/#open-roles
+
+Source: https://news.ycombinator.com/item?id=50351981

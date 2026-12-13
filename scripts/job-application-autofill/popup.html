@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Job Application Autofill</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main>
+      <h1>Job application autofill</h1>
+      <p class="notice">Works with standard Workday fields. Profile data stays in this browser’s local extension storage. Sign in with Chrome Password Manager yourself; this tool never handles passwords, submits, checks consent boxes, or uploads files. Review each application answer.</p>
+
+      <form id="profile-form">
+        <div class="actions">
+          <button type="button" id="inspect-button" class="secondary">Inspect fields</button>
+          <button type="button" id="fill-button" class="primary">Save and fill this page</button>
+          <button type="button" id="reset-button" class="secondary">Reset to known defaults</button>
+        </div>
+        <output id="status" aria-live="polite"></output>
+        <pre id="diagnostics" aria-live="polite"></pre>
+
+        <section>
+          <h2>Contact and links</h2>
+          <div class="grid">
+            <label>First name<input name="firstName" autocomplete="given-name"></label>
+            <label>Last name<input name="lastName" autocomplete="family-name"></label>
+            <label>Email<input name="email" type="email" autocomplete="email"></label>
+            <label>Phone number (optional)<input name="phone" type="tel" autocomplete="tel"></label>
+            <label>City<input name="city" autocomplete="address-level2"></label>
+            <label>State<input name="state" autocomplete="address-level1"></label>
+            <label>Country<input name="country" autocomplete="country-name"></label>
+            <label>LinkedIn URL<input name="linkedin" type="url"></label>
+            <label>GitHub URL<input name="github" type="url"></label>
+            <label>Portfolio URL<input name="website" type="url"></label>
+          </div>
+        </section>
+
+        <section>
+          <h2>Application answers</h2>
+          <label>Base salary expectation (leave blank if undecided)<input name="salaryExpectation" inputmode="text"></label>
+          <div class="grid">
+            <label>U.S. work authorization
+              <select name="workAuthorized">
+                <option value="">Unconfirmed — leave unanswered</option>
+                <option value="true">Yes</option>
+                <option value="false">No</option>
+              </select>
+            </label>
+            <label>Employer sponsorship requirement
+              <select name="requiresSponsorship">
+                <option value="">Unconfirmed — leave unanswered</option>
+                <option value="true">Yes</option>
+                <option value="false">No</option>
+              </select>
+            </label>
+          </div>
+          <label>General professional summary<textarea name="personalSummary" rows="4"></textarea></label>
+          <label>Trading / fintech experience<textarea name="tradingExperience" rows="5"></textarea></label>
+          <p class="hint">The backend and cloud experience questions are prefilled from your documented profile. Salary and legal answers start blank. Cover letters, unknown questions, checkboxes, and submit buttons are never changed. Resume attachment is a separate, explicit action below.</p>
+        </section>
+
+        <section>
+          <h2>Resume attachment</h2>
+          <label>Choose resume file (saved locally)<input id="resume-file" type="file" accept=".pdf,.doc,.docx,.odt,.rtf,.txt,.md,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"></label>
+          <output id="resume-status" aria-live="polite">No resume selected.</output>
+          <div class="actions">
+            <button type="button" id="attach-resume-button" class="primary">Attach resume to this page</button>
+            <button type="button" id="clear-resume-button" class="secondary">Clear saved resume</button>
+          </div>
+          <button type="button" id="ashby-permission-button" class="secondary">Enable embedded Ashby applications</button>
+          <p class="hint">Choose your resume once; it is stored only in this browser’s local extension storage (up to 3 MiB). Attach works only after you click it, targets one clearly labeled Resume upload field, never replaces an existing attachment, and never submits the form. Embedded Ashby forms require the optional site access above. Cover-letter and “autofill from resume” fields are left alone.</p>
+        </section>
+
+        <section>
+          <h2>Workday work history</h2>
+          <label class="check-label"><input name="fillWorkHistory" type="checkbox"> Repair all Workday work-history rows (replace parsed values)</label>
+          <p class="hint">Enabled by default. It matches all existing rows to your resume in newest-to-oldest order, requires the row count and any existing company names to match, then updates employer, title, description, and month/year dates. It changes no work-history values if validation fails. Uncheck to skip repair. It never changes locations or current-employment checkboxes and never adds rows or clicks Save/Continue.</p>
+        </section>
+
+        <details class="advanced-section">
+          <summary>Advanced — clearance and other application info</summary>
+          <div class="advanced-content">
+            <p class="hint">These include personal legal, eligibility, clearance, relationship, relocation, contact-consent, and voluntary demographic answers. They are stored only in this browser’s extension storage. They start unanswered; set only the answers you choose. The terms/signature checkbox is intentionally left for you to review and check manually.</p>
+            <div id="application-question-fields" class="question-fields"></div>
+          </div>
+        </details>
+
+      </form>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

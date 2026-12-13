@@ -1,0 +1,12 @@
+Software Engineer, Streaming Systems — Hightouch
+
+Dear Hightouch team,
+
+The Streaming Systems role interests me because reliable event ingestion sits at the intersection of backend engineering, data infrastructure, and customer-facing product behavior. At JumpCloud, I managed APIs and osquery event pipelines into PostgreSQL, Kafka, and Snowflake, migrated services from EC2 toward Nomad/Kubernetes, diagnosed production issues, and participated in incident on-call. At Showroom Logic, I built distributed ETL and scheduled reporting workflows, and I’ve continued building Python/Go services and data products. I’d be excited to apply this experience to Hightouch’s streaming platform and learn the specific operating patterns needed for its very high event volume.
+
+Best,
+John Curran
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223

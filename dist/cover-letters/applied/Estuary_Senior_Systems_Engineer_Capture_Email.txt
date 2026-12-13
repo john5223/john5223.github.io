@@ -1,0 +1,41 @@
+APPLIED
+
+
+To: careers@estuary.dev
+Subject: Senior Systems Engineer, Capture & Materializations — John Curran
+
+Hello Estuary team,
+
+I’m writing to express interest in the Senior Systems Engineer role on Capture & Materializations. I’m a senior software and platform engineer with 14+ years building and operating backend services, APIs, data pipelines, and distributed systems. Estuary’s focus on dependable data movement and understanding the real behavior of external systems is especially appealing to me.
+
+At Showroom Logic, I built distributed ETL and scheduled workflows that aggregated advertising data into reports, and led production Flask and Django backend development with SQLAlchemy, MySQL, and PostgreSQL. At JumpCloud, I worked on event pipelines that moved osquery data through PostgreSQL, Kafka, and Snowflake. I’ve also built API integrations and asynchronous workers in Python, Go, Celery, and Redis, and I’m comfortable investigating edge cases across APIs, data stores, and production operations.
+
+I bring strong Python experience, practical Go experience, cloud and Kubernetes background, and a bias toward understanding failure modes and keeping systems maintainable. I haven’t worked directly on Estuary’s connector platform, but the integration, pipeline, and operational problems in this role map well to systems I’ve built and supported.
+
+My resume is available at [https://john5223.github.io/JohnCurranJr-Resume-2026.pdf](https://john5223.github.io/JohnCurranJr-Resume-2026.pdf). Portfolio: [https://john5223.github.io](https://john5223.github.io). GitHub: [https://github.com/john5223](https://github.com/john5223).
+
+Thank you for your consideration. I’d welcome a conversation about the role and the systems your capture and materialization teams are building.
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Original job post
+
+Estuary — Senior Systems Engineer (Capture & Materializations)
+
+Location: United States / remote · Experience: 8+ years
+
+Estuary builds a real-time data integration platform combining change-data capture, streaming, and declarative configuration. Capture and Materialization teams build connectors that extract data from varied sources and load it reliably into downstream destinations.
+
+Responsibilities include investigating SaaS API and database behavior, rate limits and consistency models; building Go-first connectors with Python and Rust where appropriate; handling distributed state, exactly-once delivery, and backpressure; and balancing external-system constraints with core-engine performance. The role also involves design documents, code reviews, mentoring, and maintaining performance, correctness, and developer experience.
+
+Requirements include 8+ years of backend experience, strong Go, comfort with Python/Rust, reliable integration and data movement experience (checkpointing, schema drift, consistency), concurrency, memory management, networking (gRPC/TCP/IP), and clear communication. CDC/Kafka/Flink, Rust, open-source data infrastructure, and startup experience are bonuses.
+
+The posting says candidates with a strong systems background are encouraged even if they do not meet every qualification. It offers remote work, competitive compensation and equity, benefits, and quarterly offsites.
+
+Application: Email careers@estuary.dev. The listing gives the contact but no specific letter prompt.
+
+Source: https://estuary.dev/about/#senior-systems-engineer-capture-materializations

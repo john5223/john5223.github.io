@@ -1,0 +1,23 @@
+Cover Letter
+
+Subject: Software Engineering Opportunities — John Curran
+
+Dear Hiring Manager,
+
+I’m a senior software and platform engineer with more than 14 years of experience building and supporting production systems. My work spans Python and Go services, APIs and data pipelines, cloud infrastructure, Kubernetes, and production troubleshooting. I enjoy taking complex problems from design through reliable operation.
+
+At BrainGu, supporting Air Force LevelUP, I deployed Platform One’s RKE2/Big Bang Kubernetes platform into Cloud One (AWS GovCloud), using Terraform and GitOps to manage supporting infrastructure and CSI storage for application teams across staging, test, and production. At ManTech, I automated lab and networked systems and helped build deployable infrastructure kits. At Red Knight, I deployed Kubernetes platforms, automated bare-metal provisioning, and packaged services for disconnected environments. In other roles, I’ve built secure service integrations, backend APIs, and data-processing systems across AWS, GCP, and Azure.
+
+I bring a practical, collaborative approach, with an emphasis on maintainable software, thoughtful automation, and clear communication. I’d welcome the opportunity to discuss how my engineering experience could support your team’s work.
+
+My resume is attached. More about my work is available through the links below.
+
+Thank you for your consideration.
+
+Best,
+John Curran
+curran736@gmail.com
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223

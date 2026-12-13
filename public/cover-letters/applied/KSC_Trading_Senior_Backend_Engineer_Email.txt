@@ -1,0 +1,35 @@
+APPLIED
+
+
+To: hiring@ksctrading.com
+Subject: Senior Backend Software Engineer — John Curran
+
+Hello KSC Trading team,
+
+I’m interested in the Senior Backend Software Engineer role. I’m a senior software engineer with 14+ years of experience building APIs, data-processing systems, and production applications, and I’ve independently built a market-analysis and trading-reporting application that gives me a direct interest in the problems your team works on.
+
+My application collects market data, scores historical candlestick-pattern outcomes, and produces symbol- and industry-level analysis. It uses a Flask API, PostgreSQL, and distributed Celery/Redis workers, with reports that combine pattern results, charts, news, and analyst ratings. I built the system end to end, from data ingestion and persistence through analysis and reporting. Professionally, I’ve also built distributed ETL, reporting systems, and data pipelines using Python, SQL, PostgreSQL, Kafka, and Snowflake.
+
+I understand that KSC’s production stack is Java, GCP, and PostgreSQL. My strongest recent backend work is in Python and Go, and I have Java in my broader engineering background; I’m prepared to learn the specifics of your stack and contribute through sound systems design, careful data handling, and reliable production operations.
+
+My resume is available at https://john5223.github.io/JohnCurranJr-Resume-2026.pdf. The trading project is at https://john5223.github.io/patterns, with more of my work at https://john5223.github.io and https://github.com/john5223.
+
+I’d welcome a conversation about how my software and market-data experience could help maintain and extend KSC’s trading infrastructure.
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Original job post
+
+KSC Trading — Senior Backend Software Engineer
+
+KSC Trading is a proprietary algorithmic trading firm focused on automated trading in sports and prediction markets. The company said the role would maintain and expand its trading infrastructure, including exchange and data-source integrations, market-data normalization, backtest performance, and systems for monitoring and analyzing live trading.
+
+The existing stack is Java, Google Cloud Platform, and PostgreSQL; prior experience with that stack is not required. The role was described as remote or NYC hybrid, with at least four hours of U.S. Eastern Time overlap. The post listed total compensation of $200,000–$250,000 plus benefits.
+
+Application: Email hiring@ksctrading.com with a résumé.
+
+Source: Hacker News “Who is Hiring?” November 2026 post.

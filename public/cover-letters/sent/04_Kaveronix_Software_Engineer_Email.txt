@@ -1,0 +1,42 @@
+To: hassan.amir@kaveronix.com
+Subject: Software Engineer — John Curran
+
+Hello Hassan,
+
+I’m interested in the Software Engineer opportunity at Kaveronix. I’m a senior software and platform engineer with 14+ years of experience building production backend services, APIs, data workflows, and web applications. I’m based in San Antonio, Texas, and I’m looking for work where I can contribute across implementation, operations, and problem-solving.
+
+My recent experience includes React, API development, and CI/CD pipeline expansion. I’ve implemented secure service integrations and React administration workflows, and I’m comfortable learning a team’s stack and taking work from an unclear requirement through delivery and support. My hands-on experience also includes Python, Go, JavaScript/React, SQL, PostgreSQL, MySQL, AWS, GCP, Docker, and Kubernetes. At Showroom Logic, I led Flask and Django development and built distributed ETL and reporting systems.
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+I’d be glad to share more about my experience and learn about the systems your team is building.
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Original job post
+
+Kaveronix | Software Engineer — Remote — US Only | US Work Authorization Required
+
+Kaveronix is looking for experienced Software Engineers currently based in the United States for fully remote opportunity
+
+What we’re looking for:
+
+Candidates should have at least 4 years of professional experience in software engineering, with a strong understanding of modern development practices and workflows. Experience with technologies such as React, Node.js, Python, Java, .NET, TypeScript, or cloud platforms is preferred. Strong communication, analytical thinking, and problem-solving abilities are essential.
+
+What we offer:
+
+- Fully remote work
+- Flexible working hours
+- Competitive compensation based on experience
+
+Compensation: $80,000–$180,000/year, depending on experience.
+
+If you're interested, please send your resume to hassan.amir@kaveronix.com
+
+Source: https://news.ycombinator.com/item?id=50344339

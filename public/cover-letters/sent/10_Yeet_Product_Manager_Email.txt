@@ -1,0 +1,34 @@
+To: work@yeet.cx
+Subject: Product Manager — John Curran
+
+Hello yeet team,
+
+I’m reaching out about the Product Manager opportunity. I’m a software and platform engineer with 14+ years of experience building production systems and collaborating across product and engineering work. The focus on Linux internals, distributed systems, and developer experience is closely connected to the systems and infrastructure problems I’ve worked on.
+
+Lead with recent product-adjacent platform work. I have worked on ambiguous product needs directly: translating operational workflows into service and UI changes, delivering React administration workflows, integrating APIs, and supporting systems through deployment. My technical experience includes Python, Go, Linux, Kubernetes, networking, and cloud infrastructure. I enjoy understanding how tools behave at a lower level and explaining trade-offs, but I don’t want to overstate direct product-management experience.
+
+Some systems I find interesting include Linux networking and provisioning workflows, OpenStack Neutron, and the developer-facing APIs and automation that make infrastructure operable. I’d be glad to share more about my work and hear what product ownership means on your team.
+
+Best,
+John Curran
+curran736@gmail.com
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+-------------------
+
+Original job post
+
+yeet | Chicago, IL / Remote | Full-Time
+
+Building a dynamic runtime on top of the Linux BPF sub-system. Looking for extremely talented / passionate product managers with a deep interest in Linux internals, Distributed Systems, Dev Tools, Great Developer Experiences and Systems programming.
+
+Feel free to tell us all about your favorite GNU core utilities / Linux system calls / kernel sub-systems at: work [at] yeet.cx
+
+You can visit us at https://yeet.cx/
+
+For more jobs check out https://yeet.cx/careers
+
+Source: https://news.ycombinator.com/item?id=50344773

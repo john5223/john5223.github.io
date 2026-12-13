@@ -1,0 +1,24 @@
+Senior Full-Stack Engineer — Grafana Data Source Plugins
+
+Dear Grafana Labs team,
+
+I’m drawn to the Data Source Plugins squad’s work making data from services and databases dependable inside Grafana Cloud. I’ve used Grafana and Loki for observability, built and supported backend integrations with Python and Go, worked with PostgreSQL/MySQL and Kafka-backed data flows, and deployed services on Kubernetes with GitOps and CI/CD. My operational work has included production troubleshooting, incident response, and tracing issues across applications, clusters, and networked systems. I’d bring that combination of integrations and reliability experience to the plugin portfolio and learn the Grafana plugin APIs and release workflow.
+
+Best,
+John Curran
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+---
+
+Gap analysis — review only; do not include in the application
+
+- Direct fit: Go, Kubernetes, microservices, PostgreSQL/MySQL, Grafana/Loki observability, production troubleshooting, and on-call participation are documented.
+- Gaps: The official role requires solid TypeScript and ongoing plugin authoring. The résumé documents JavaScript/React but does not establish solid TypeScript depth or prior Grafana plugin development. Do not claim either.
+- Application: current Greenhouse posting is a U.S.-remote form. It asks for résumé, location/time zone, work eligibility, sponsorship, “Anything else,” and how the candidate heard about Grafana; answer legal/work-status fields only after confirmation.
+
+Original HN post — reference only (short excerpt; complete factual summary follows) “Or join our Plugins team to develop the portfolio of data source plugins published directly by Grafana Labs.” Source: https://news.ycombinator.com/item?id=50726835
+
+Full post details, paraphrased — reference only: Grafana Labs advertised full-time Senior Fullstack Engineer openings remotely in the U.S. or Canada. One opening is on the Catalog team, supporting the open-source community and commercial partners who build, publish, and monitor more than 300 Grafana plugins; the post links to the Catalog role. A second opening is on the Plugins team, developing Grafana-published data-source plugins; the post links to the Data Source Plugins role. The hiring post says candidates are a good fit if they are self-starting, contribute to product direction and customer feedback loops, have solid Go, TypeScript, and Kubernetes experience, and have improved service operations or participated in on-call.

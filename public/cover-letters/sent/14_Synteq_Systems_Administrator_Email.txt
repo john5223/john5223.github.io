@@ -1,0 +1,28 @@
+To: careers@synteq.com
+Subject: Application: Systems Administrator — John Curran
+
+Hello Synteq team,
+
+I’m interested in the Systems Administrator opening because it spans infrastructure layers I’ve worked across: Linux, virtualization, bare-metal provisioning, networking, Kubernetes, and deployment automation. While contracting at RamNode, I used Proxmox while working on its OpenStack cloud implementation, giving me relevant hands-on experience with virtualization in a cloud-infrastructure environment. At Rackspace, I tested Ceph block and object storage as part of Private Cloud quality engineering—experience relevant to validating storage services in an OpenStack environment. I also automated MAAS/PXE provisioning and troubleshot RKE2 services and switch configuration at Red Knight, supported a 50-plus-server lab at ManTech, and managed Terraform/GitOps infrastructure for Platform One on Cloud One (AWS GovCloud) at BrainGu. My Proxmox and Ceph experience has been hands-on implementation and testing rather than ownership of production fleets. Have experience moving from Proxmox to Openstack with a company called Ramnode on a contract over 8 years ago. Looking forward to hearing about the position and if my background would be a good fit.
+
+Best,
+John Curran
+curran736@gmail.com
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+-------------------
+
+Gap analysis — review only; do not include in the email
+
+- Direct/adjacent fit: Linux, bare-metal provisioning, MAAS/PXE, networking, Kubernetes, Terraform/GitOps, and cross-layer production troubleshooting are documented. The candidate has used Proxmox while contracting on RamNode’s OpenStack cloud implementation and tested Ceph block and object storage at Rackspace; both are directly relevant to the role’s virtualization and storage environment.
+- Scope to clarify: These examples establish hands-on Proxmox experience and Ceph storage testing, not ownership or day-to-day administration of production Proxmox/KVM or Ceph fleets. The official posting emphasizes that operational scope, so describe the experience accurately and be ready to explain the systems and testing performed.
+- Eligibility/location: The current official role is remote only for candidates based in Austin, TX or Chicago, with possible travel and U.S. work authorization required. San Antonio eligibility, willingness to travel/relocate, and work authorization need personal confirmation. The HN post separately advertised SRE/SWE roles as U.S.-remote, but those roles are not on the current official careers page.
+
+Original HN post — detailed summary (paraphrased), reference only
+
+Synteq described itself as a developer-cloud provider operating its own hardware and network, with large bare-metal, GPU, VPS, storage, and PaaS deployments across multiple U.S. data centers. Its December post listed openings for a junior network administrator (Arista, anycast, EVPN/VXLAN, BGP, spine-leaf, and 100–400G experience preferred); SRE/SWE engineers with enterprise production-systems experience (critical infrastructure is a bonus); a growth generalist; sysadmins at all experience levels (bare metal, Proxmox, and Ceph are bonuses); and technical support staff with some VPS tinkering experience. The post describes a small close-knit team that has grown over the past year. It gives Austin, TX and Chicago, IL as office locations and labels roles onsite/remote in the U.S.; applications may be made through synteq.com/career or by direct message to the poster on X. The current official Systems Administrator posting is more specific: remote candidates must be based in Austin or Chicago and travel may be required.
+
+Source and author: https://news.ycombinator.com/item?id=50717722

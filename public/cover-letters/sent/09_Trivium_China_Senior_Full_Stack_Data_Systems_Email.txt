@@ -1,0 +1,29 @@
+To: ks@triviumchina.com
+Subject: Senior Full Stack Developer — Data Systems and Services — John Curran
+
+Hello Trivium team,
+
+Your description of a data platform that collects, enriches, and serves policy information sounds like a strong match for my backend and platform experience. I’ve built Python/Django APIs, PostgreSQL-backed products, Kafka and ETL pipelines, and Terraform-managed cloud infrastructure. At BrainGu, I deployed Platform One’s RKE2/Big Bang platform into Cloud One (AWS GovCloud); at JumpCloud, I supported production event pipelines; and at Showroom Logic, I built distributed ETL and reporting systems. I’ve also worked on observability and production operations, including troubleshooting, monitoring, and alerting.
+
+Looking forward to hearing how my background could help contribute to the teams efforts.
+
+Best,
+John Curran
+curran736@gmail.com
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+-------------------
+
+Gap analysis — review only; do not include in the email
+
+- Strong stack overlap: Python/Django, PostgreSQL, AWS, Terraform, APIs, ingestion/ETL, and end-to-end platform support are documented. Chinese-language ability is described as helpful in the HN post, not mandatory.
+- Gaps/status: The role-specific engineering opening is not on Trivium’s current careers page, which currently describes analyst roles. Confirm it remains open before sending an application. The résumé does not establish China-policy experience, Chinese fluency, or China-related writing samples; do not imply these. The HN poster also asks for a personal introduction and requests that it be non-AI-generated. This AI-assisted draft should not be represented as unaided writing; personalize it yourself if you proceed.
+
+Original HN post — detailed summary (paraphrased), reference only
+
+Trivium China advertised a full-time Senior Full Stack Developer — Data Systems and Services role, remote within the U.S. for U.S.-based candidates. Trivium describes itself as a small, fast-moving consultancy monitoring Chinese government policy for large companies, investors, and governments. The role would own an end-to-end data platform for collecting open-source policy information, processing and enriching it, and delivering it to analysts and clients through multiple channels; responsibilities include ingestion, parsing pipelines, APIs, and the AWS infrastructure. The post asks for at least five years building or operating commercial APIs/data services. Preferred experience includes AWS provisioning in data-heavy environments and agentic workflows; bonuses include model fine-tuning or RAG, Chinese language ability (helpful but not required), and infrastructure-as-code such as Terraform. The stated stack is AWS, Python, Django, PostgreSQL, Docker, and LLMs. The post mentions competitive salary and benefits, occasional in-person meetups, generous holiday time, ownership, a small low-ego team, and geopolitical subject matter. Applicants are asked to send a résumé and personal introduction to ks@triviumchina.com. The hiring poster explicitly requests a non-AI-generated personal introduction and says no recruiters.
+
+Source and author: https://news.ycombinator.com/item?id=50729251

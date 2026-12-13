@@ -1,0 +1,14 @@
+Senior Backend Engineer — Sphinx Defense
+
+Dear Sphinx Defense team,
+
+I’m interested in the Senior Backend Engineer role because it combines resilient backend services, cloud infrastructure, and operational ownership in a mission-critical environment. I bring 14+ years of experience building Python and Go services, APIs, data pipelines, and production infrastructure. At Showroom Logic, I led Flask/Django backend development with SQLAlchemy and PostgreSQL/MySQL and built distributed ETL systems. At BrainGu, I supported Kubernetes deployments with Terraform and GitOps; at ManTech, I built and operated network-traffic and packet-capture systems for an IDS testing environment, including production troubleshooting across services and network infrastructure.
+
+That combination of backend engineering, cloud delivery, testing, and operational problem-solving is relevant to Sphinx’s communications platform. My documented Python frameworks are Flask and Django REST Framework rather than FastAPI, and I have not worked directly on satellite command-and-control systems. I would bring the adjacent production and defense-infrastructure experience without overstating either point.
+
+Best,
+John Curran
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223

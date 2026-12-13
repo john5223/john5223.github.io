@@ -1,0 +1,60 @@
+To: jobs@evenstamp.com
+Subject: Systems / Security Engineer — John Curran
+
+Hello Evenstamp team,
+
+Your approach of combining server-side wire telemetry with client-side signals makes the Systems / Security Engineer role especially interesting to me. My strongest relevant experience is in Linux networking and performance troubleshooting: at ManTech I configured packet-routing infrastructure, built traffic-generation capacity up to 10 Gb/s, and measured 6 Gb/s packet capture; at Rackspace I worked with OpenStack Neutron networking and IPAM; and at Red Knight I debugged production infrastructure across switches, hardware, and Kubernetes services. I’d bring that network-and-platform perspective to your engineering team and would be interested in learning more about the Rust and eBPF work.
+
+Best,
+John Curran
+curran736@gmail.com
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+-------------------
+
+Gap analysis — review only; do not include in the email
+
+- Direct/adjacent fit: Linux/TCP networking, packet capture and traffic generation, OpenStack networking/IPAM, VPNs, switches, and cross-layer troubleshooting are documented.
+- Major gaps: The role centers on Rust/Axum, eBPF, browser/VM internals, WebGPU/WASM probes, and device fingerprinting. Those are not established in the résumé. Do not imply Rust, eBPF, or browser-fingerprinting experience. The HN post says remote but does not state country eligibility; confirm Texas eligibility and that the position is still open before sending.
+- The HN post asks for a code link or a short note about something built/debugged; the paragraph above is the requested short note. No formal salary range was posted.
+
+Original HN post — detailed summary (paraphrased), reference only
+
+Evenstamp advertises a full-time remote Systems / Security Engineer role building device-identity and anti-fraud software to detect multi-accounting and anti-detect browsers. The company says it correlates server-side network telemetry—including an AF_PACKET SYN sniffer for TTL/MSS and an eBPF traffic-control classifier for TCP/TLS handshake RTT—with client-side WebGPU/WASM probes and behavioral signals. The described product is a Rust/Axum backend with SQLite, a TypeScript/WASM collector, and a Next.js dashboard. The day-to-day focus is creating browser/VM contradiction checks and keeping the Rust backend and eBPF probes performant. The poster invites applicants to email jobs@evenstamp.com with a code link or a short example of something built or debugged, and links to a live probe page at https://m.evenstamp.com.
+
+Source and author: https://news.ycombinator.com/item?id=50743521
+
+---
+
+Role and technology explainer — research notes, not part of the application
+
+## What the job appears to involve
+
+This is a systems/security engineering role for a device-identity and anti-fraud product. Based on the company’s site and HN post, the product combines several signal families: network packet metadata, connection timing, browser and graphics behavior, and human interaction patterns. The purpose is to detect when one real device is being presented as multiple “new” users, or when browser/VM tools produce signals that conflict with the claimed device. The engineering work is therefore likely split across low-level Linux/network telemetry, browser-side measurement, a Rust service, and integration/testing of those signals. Product accuracy, latency, false positives, and privacy are central concerns—not simply writing general backend APIs.
+
+## Terms and topics behind the listed gaps
+
+- **AF_PACKET / SYN capture:** AF_PACKET is a Linux packet-socket interface for receiving or sending packets at the device/Layer-2 boundary. The post’s “SYN sniffer” refers to looking at TCP connection-start packets and their headers before a connection is established. This is closely related to packet capture and traffic analysis already documented from ManTech, but implementing and maintaining an AF_PACKET capture service is not specifically established. On Linux, packet sockets require elevated capability (`CAP_NET_RAW`); any production collector needs strict least-privilege, isolation, and careful handling of captured metadata. Reference: [packet(7)](https://man7.org/linux/man-pages/man7/packet.7.html).
+
+- **TTL and MSS:** TTL (time to live) is a hop limit in IP packets; MSS (maximum segment size) is a TCP option that advertises the largest TCP payload the sender wants to receive. Their values and combinations can offer clues about the network stack or path. They are heuristics, not dependable identifiers by themselves: routing, operating systems, VPNs, proxies, and configuration can change them, and many devices share similar values. Existing packet-capture/network work is transferable; designing a robust fingerprint from these features is not documented.
+
+- **eBPF TC classifier:** eBPF lets verified programs run at selected points in the Linux kernel. “TC” means Traffic Control; a TC classifier attaches at a network-interface traffic-control hook and can inspect/classify packets, with actions depending on how it is attached. It can provide efficient per-packet observations without moving every packet through a user-space capture loop, but it introduces kernel-version/verification, performance, privilege, observability, and deployment concerns. The résumé documents kernel/Linux networking and packet capture, not eBPF programming or TC classifier ownership. Reference: [eBPF TC classifier documentation](https://docs.ebpf.io/linux/program-type/BPF_PROG_TYPE_SCHED_CLS/).
+
+- **TCP/TLS handshake RTT:** RTT is elapsed time between protocol events. Measuring the TCP setup and TLS setup separately can help estimate network/proxy delay and distinguish where latency is introduced. This is timing metadata; it does not mean decrypting TLS traffic. Measurements are noisy and affected by network distance, congestion, retransmission, device load, and server response time. The transferable part is network-performance measurement and packet troubleshooting; this exact handshake classifier is not in the résumé.
+
+- **Rust and Axum:** Rust is a systems language emphasizing memory safety and performance. Axum is an asynchronous Rust HTTP routing/request-handling framework built around handlers, extractors, and middleware. The role’s backend is described as a single Rust binary with SQLite. The user’s Go/C/C++ and backend experience may help with systems concepts, but Rust/Axum production experience is not established. References: [The Rust Book](https://doc.rust-lang.org/book/) and [Axum documentation](https://docs.rs/axum/latest/axum/).
+
+- **SQLite:** SQLite is an embedded, serverless SQL database stored in ordinary files, rather than a separate database server. That can simplify a compact single-binary deployment, but the engineer still needs to reason about transactions, concurrent access, migrations, backups, file permissions, durability, and what happens when the service is replicated across machines. The résumé shows relational database experience, but not SQLite or this specific deployment model. Reference: [About SQLite](https://www.sqlite.org/about.html).
+
+- **Browser/VM contradiction checks:** The post describes checks for cases where a browser claims one kind of device but its rendering, graphics, system, or runtime behavior suggests another. A virtual machine may use software rendering or expose inconsistent hardware/browser signals; anti-detect browsers may alter some signals while leaving other interfaces different. These are product-level detection ideas, not a standardized single test. Browser internals and VM-detection research are substantial gaps in the documented background. Evenstamp’s [public product explanation](https://evenstamp.com/) is the employer’s description of its own techniques, not independent proof of accuracy.
+
+- **WebGPU and WASM:** WebGPU is a browser API that gives web applications access to GPU rendering and general-purpose compute; hardware/driver-dependent behavior can be used as one class of device signal. WebAssembly (WASM) is a portable, sandboxed compilation target that runs alongside JavaScript in the browser; it can package performance-sensitive code, but does not automatically make a probe trustworthy or unique. The post’s “WebGPU/WASM probes” means client-side code is part of the collection/measurement system. JavaScript/React experience is adjacent; WebGPU, shader/compute programming, and WASM implementation are not established. References: [MDN WebGPU](https://developer.mozilla.org/en-US/docs/Web/API/WebGPU_API) and [MDN WebAssembly](https://developer.mozilla.org/en-US/docs/WebAssembly).
+
+- **Device fingerprinting and privacy:** A fingerprint combines observable attributes to recognize a device across sessions or browsers without relying only on cookies. Evenstamp’s site describes using device/network/behavioral signals for fraud-risk decisions and claims isolated, encrypted identity data. This area needs careful treatment of consent, data minimization, retention, security, false positives, and applicable privacy law. “GDPR-ready” is an employer claim and should not be repeated as independently verified certification.
+
+## How to describe the fit accurately
+
+The strongest bridge is the user’s hands-on Linux/TCP networking, packet capture and traffic generation, OpenStack networking/IPAM, switch/VPN work, production troubleshooting, and Python/Go backend experience. The specifically missing technologies are Rust/Axum, eBPF/TC, browser internals, WebGPU/WASM, and device-fingerprinting product work. Do not claim these. If applying, frame the candidacy around relevant network-systems debugging and willingness to learn the specialized implementation, while recognizing that the post appears to seek someone who can contribute directly in several of those areas.

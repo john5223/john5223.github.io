@@ -1,0 +1,41 @@
+To: nicholas.hanson@govstar.us
+Subject: Hacker News — Security Engineer and Data Engineer — John Curran
+
+
+Hello Nicholas,
+
+I’m interested in both the Security Engineer and Data Engineer roles at GovStar. I’m a senior software and platform engineer with 14+ years of experience building and operating production systems, cloud infrastructure, data pipelines, and security-related workflows. GovStar’s mission calls for dependable engineering across data, applications, infrastructure, and operational controls—areas where I have relevant experience.
+
+For security and platform work, at Red Knight I deployed Kubernetes platforms for disconnected environments, built CI/CD and GitOps workflows, and troubleshot infrastructure and application issues across hardware, charts, and Python/Go services. At ManTech, I supported a large Air Force research lab, automated infrastructure provisioning, configured network and traffic-capture systems, and tested intrusion-detection deployments. I obtained a TS/SCI clearance in 2020; it expired in 2026 while I was working in a position that did not require an active clearance. I remain eligible to obtain the clearance required for this role. In recent platform work, I implemented Keycloak/JWT authentication and authorization with replay protection and audit logging. I have worked with AWS, GCP, and Azure; I do not claim direct FedRAMP or DHS Public Trust program experience.
+
+For data engineering, at Showroom Logic I built distributed ETL and scheduled workflows that combined data from multiple sources into business reports. At JumpCloud, I worked on osquery event pipelines flowing through PostgreSQL, Kafka, and Snowflake. I’ve also developed Python APIs and SQL-backed services and built CI workflows and production service integrations. My hands-on experience includes Python, SQL, PostgreSQL, Git, CI/CD, and Docker. I have not used Databricks professionally, but have worked with adjacent data-platform technologies.
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+I’d welcome a conversation about which role best matches the team’s current needs and how my security/platform and data-pipeline experience could contribute.
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Original job post
+
+GovStar | https://govstar.us/ | Remote (U.S. Eastern/Central Time) | Security Engineer + Data Engineer | U.S. Citizens
+
+GovStar is hiring two talented, mission-focused, courageous engineers to build and protect mission-critical data, AI, and analytics capabilities supporting U.S. national security missions.
+
+Security Engineer — Design, implement, and operate security controls across applications, data platforms, cloud infrastructure, and DevSecOps workflows. Strong experience with IAM/RBAC, encryption, SIEM/logging, vulnerability management, incident response, ATO/continuous monitoring, NIST 800-53, FedRAMP/FISMA, and Azure/AWS/GCP required.
+
+Data Engineer — Build and modernize data pipelines, integrations, and architectures across source systems, warehouses, and future lakehouse environments. Strong Python, SQL/PostgreSQL, CI/CD, Git, and data architecture experience required; Docker, Snowflake, Databricks, AWS/Azure preferred.
+
+Both roles require: U.S. citizenship • Must reside in U.S. in Eastern or Central Time Zone • Ability to obtain DHS Public Trust • BA/BS + at least 7 years relevant experience.
+
+Compensation varies by experience and qualifications. Benefits include medical, dental, vision, 401(k) matching, PTO, and an employee shares program.
+
+To apply, email your resume and GitHub profile to nicholas.hanson@govstar.us. Please mention “Hacker News” and the role in the subject line.
+
+Source: https://news.ycombinator.com/item?id=50346358

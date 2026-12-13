@@ -1,0 +1,57 @@
+Apply online (role page with embedded application form; no application email listed): https://posthog.com/careers/site-reliability-engineer-(us-pacificmountain-time)
+
+Cover Letter — tailored to the form prompt
+
+Dear PostHog Hiring Team,
+
+PostHog’s Cloud Foundations mission—to make deploying, scaling, and managing stateful production systems easy, fast, and reliable—matches the platform engineering work I enjoy, and I’m drawn to the team’s focus on automation that reduces operational load. At BrainGu, supporting Air Force LevelUP, I deployed Platform One’s RKE2/Big Bang Kubernetes platform into Cloud One (AWS GovCloud), managed supporting infrastructure with Terraform, used Argo CD and Flux for GitOps deployments, integrated CSI storage, and supported releases across staging, test, and production; at Red Knight, I deployed RKE2 services with Helm, Flux, and Argo CD and built CI/CD pipelines for disconnected environments; at JumpCloud, I supported production PostgreSQL/Kafka/Snowflake event pipelines, diagnosed service issues, and participated in on-call, and earlier helped operate a distributed hosting platform serving thousands of dealer websites. 
+
+Looking forward to discussing how my background could help with your teams goals.
+
+Best,
+John Curran
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+---
+
+Gap analysis — for review; do not include this section in the application
+
+1. EKS and cluster scale: BrainGu’s Platform One deployment was RKE2/Big Bang on Cloud One (AWS GovCloud), not EKS. The résumé documents multiple deployment environments and a separate 50-plus-server test lab, but no ownership of EKS fleets, Karpenter, Cilium, or clusters with thousands of nodes. Kubernetes and operations experience transfer, but they are not proof of PostHog-scale EKS experience.
+
+2. Multi-account AWS: BrainGu documents managing supporting AWS GovCloud infrastructure with Terraform and GitOps. It does not specify AWS Organizations, account count, cross-account IAM/networking, or organization-wide governance. Cloud One deployment experience is relevant but does not establish ownership of its cloud service or account structure.
+
+3. Terraform/Terragrunt: Terraform is directly supported; Terragrunt is not documented. Treat Terragrunt as a learnable adjacent tool, not existing experience.
+
+4. Stateful systems and recovery: CSI integration at BrainGu and PostgreSQL/Kafka/Snowflake pipelines at JumpCloud are relevant. The résumé does not establish operating petabyte-scale databases, queues, or storage fleets, or owning backup/restore and rebalancing automation at that scale.
+
+5. Evidence of scale, with boundaries: Showroom Logic’s distributed hosting platform served thousands of dealer websites. At ManTech, the documented environment was a 50-plus-server lab plus ten deployable kits of seven to ten servers each; packet capture was measured at 6 Gb/s. These are useful production/platform and performance examples, but they are not equivalent to PostHog’s multi-region EKS estate or its stated node count.
+
+6. Cloud One and Platform One: John confirms that his BrainGu LevelUP work deployed the Platform One RKE2/Big Bang Kubernetes platform into Cloud One (AWS GovCloud). The public Air Force AETC article describes the broader LevelUP software-factory and Platform One context; the personal deployment detail is user-confirmed. This is relevant AWS GovCloud/Kubernetes experience, but does not by itself establish PostHog-scale EKS, commercial AWS Organizations, or cross-account ownership.
+
+7. Location and eligibility: The role card lists Remote (US), and the SRE description specifies a US/Canada GMT-8 to GMT-6 hiring band. The original HN post generalized the company as hiring remotely from GMT-8 to GMT+2; use the narrower, role-specific terms. San Antonio is GMT-6 in standard time and GMT-5 during daylight time, so confirm work-hour overlap. The form asks about location and sponsorship; answer sponsorship based on personal status, not this résumé.
+
+Application form answers — review-only
+
+* Name: John Curran
+* Email: curran736@gmail.com
+* GitHub handle: john5223 (https://github.com/john5223)
+* Résumé/CV: required; attach public/JohnCurranJr-Resume-2026.pdf.
+* Cover letter: the form asks for a couple of sentences about why you want to join. The single detailed letter above is written as two sentences to match that prompt.
+* LinkedIn: https://www.linkedin.com/in/john-curran-77957b39
+* Portfolio: https://john5223.github.io
+* How did you hear about PostHog?: Hacker News — December 2026 “Who Is Hiring?” thread.
+* Where are you located?: San Antonio, TX, USA.
+* Do you require sponsorship to work in your desired location?: John must confirm; this is not established by the résumé or prior information.
+
+Research source: Air Force AETC, “Air Force pushes tech boundaries at new software development facility” (2020): https://www.aetc.af.mil/News/Article-Display/Article/2100791/air-force-pushes-tech-boundaries-at-new-software-development-facility/
+
+---
+
+Original Hacker News post — reference only; December 1, 2026, james_impliu https://news.ycombinator.com/item?id=50720459
+
+Short excerpt: PostHog described itself as hiring remotely and highlighted “more autonomy and transparency not through process.”
+
+Full post details, paraphrased — reference only: The December HN comment advertised full-time remote roles including Technical Customer Success Managers, Site Reliability Engineer, Product Manager for Observability, AI Research Engineer, Technical Support Engineers, and a Motion Graphics Designer. It gave a company-wide hiring timezone range of GMT-8 to GMT+2, described PostHog as building a self-driving product, and pointed applicants to its public handbook and compensation calculator. The poster emphasized autonomy, transparency, technical scale, and plans to build additional products. For this application, use the narrower, current SRE-specific location and GMT-8 to GMT-6 overlap terms verified on the official role page, not the broader company-wide timezone range in the HN post.

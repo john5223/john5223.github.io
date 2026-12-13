@@ -1,0 +1,40 @@
+APPLIED
+
+To: jobs@dutc.io
+Subject: Senior Systems and Integration Engineer — John Curran
+
+Hello Don’t Use This Code team,
+
+I’m applying for the Senior Systems and Integration Engineer role. I’m a software and platform engineer with 14+ years of experience building Python services, data pipelines, APIs, and cloud platforms. Your work with analytical and simulation systems for financial modelers and researchers closely matches problems I’ve enjoyed solving.
+
+At Showroom Logic, I led Flask and Django backend development and built distributed ETL and reporting systems. I also built a candlestick-pattern analysis and trading-reporting application end to end, using Python, Pandas, and NumPy to analyze historical outcomes. Its Flask API and PostgreSQL model support scoring and symbol/industry analysis; Celery and Redis workers collect data and run parallel analyses. Reports combine charts, news, and analyst ratings: https://john5223.github.io/patterns. I’ve also deployed and troubleshot systems using Linux, Git, Docker, Kubernetes, Ansible, and cloud infrastructure.
+
+I believe expertise grows through hands-on problem solving, careful measurement, and explaining the reasoning behind trade-offs—not just memorizing tools. My resume is at https://john5223.github.io/JohnCurranJr-Resume-2026.pdf. Portfolio: https://john5223.github.io. GitHub: https://github.com/john5223. I found the role through Hacker News’ November 2026 hiring post.
+
+I’d welcome a conversation about how my Python, data-analysis, and platform experience could help maintain and improve client simulation and analysis systems.
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Original job post
+
+Don't Use This Code: https://dutc.io | Training & Consulting | Full-Time (W-2) | Fully Remote (US-only)
+
+Don't Use This Code's mission statement grew out of a joke… let's look at something amazing that will change the way you think about this programming language feature or this open-source library… just DON'T USE THIS CODE.
+
+The core principle is: true expertise and expert knowledge is worthwhile to develop and disseminate (and this is true even if the LLM is doing a lot of the typing.) To this end, our goal is to deliver a combination of training, consulting, and hybrid coaching services to clients in the tech industry, in financial services, and at large-scale scientific research facilities. Our work involves a lot of data analysis, data visualization, modelling, simulation, and experiment tooling system and infrastructure, and is currently very Python and PyData heavy.
+
+We are looking to hire both junior and senior technical leads, as well as instructors.
+
+Provisional job requirements:
+
+- Senior Tech Lead: https://docs.google.com/document/d/1_uJdBJlGmin4gQ_9kxxFS7cH0-CaLEhmGXle8EZ6sBM/edit?tab=t.0
+- Junior Tech Lead: https://docs.google.com/document/d/1_uJdBJlGmin4gQ_9kxxFS7cH0-CaLEhmGXle8EZ6sBM/edit?tab=t.fwwr1j97nt43
+- Instructor: https://docs.google.com/document/d/1_uJdBJlGmin4gQ_9kxxFS7cH0-CaLEhmGXle8EZ6sBM/edit?tab=t.4ijv3emqfxef
+
+Given the nature of our clients, we are especially fond of hiring people with background in the sciences, including those in fields like biology or psychology, who have a strong (perhaps even self-taught) technical background.
+
+Email your résumé or LinkedIn profile and any thoughts on developing and sharing expert knowledge to jobs@dutc.io.

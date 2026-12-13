@@ -1,0 +1,29 @@
+To: jobs@taskade.com
+Subject: Full Stack Engineer — Hacker News — John Curran
+
+Hello Taskade team,
+
+I’m interested in the Full Stack Engineer role because it combines backend APIs, integrations, data workflows, and reliable automation in a product used across web and mobile. I have 14+ years of experience building production Python and Go services, APIs, PostgreSQL-backed applications, Kafka/ETL pipelines, and cloud platforms. My work includes asynchronous workers with Redis/Celery, third-party API integrations, Kubernetes deployments, Terraform, CI/CD, and production troubleshooting. At LEXSO, I also built React administration workflows connected to backend services and data-import/export APIs.
+
+I’d bring strong backend and platform experience to Taskade’s integration and automation systems. I have not shipped production LLM/agent applications to real users, and my documented frontend experience is JavaScript/React rather than the deep TypeScript/Next.js experience this full-stack role requests. I’d be glad to discuss whether the backend/API emphasis and ability to ramp on the frontend stack could be a fit.
+
+I found the opening through Hacker News’ December “Who Is Hiring?” thread.
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Review notes — do not send below this line
+
+- **Role/application:** https://www.taskade.com/jobs/full-stack-engineer
+- **HN post:** https://news.ycombinator.com/item?id=50716606
+- **Checked:** December 9, 2026. Employer page says “Apply by email” to jobs@taskade.com and links the general open-roles page. Full-time, listed San Francisco/Singapore/remote. Compensation is not disclosed.
+- **Eligibility:** The employer page does not specify which countries its remote option covers. Confirm Texas/U.S. hiring eligibility before sending.
+- **Fit gaps:** APIs, PostgreSQL, Redis, integrations, Kubernetes/cloud, and event-driven backend experience transfer. Strong full-stack TypeScript/JavaScript and React/Next.js are explicit requirements; high-throughput real-time systems, vector search, and scale to millions of concurrent users are not established. Production LLM/agent experience is listed as a bonus, not a requirement, and is also not established.
+- **Application instructions:** The HN post permits applying on the role page or emailing jobs@taskade.com; it specifies no email subject or required attachments. Subject above is a clear identifying subject, not a claimed employer requirement.

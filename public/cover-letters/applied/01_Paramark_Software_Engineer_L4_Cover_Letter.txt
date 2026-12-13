@@ -1,0 +1,28 @@
+Apply online: https://paramark.com/careers/software-engineer-l4-remote
+
+Software Engineer (L4) — Paramark
+
+Dear Paramark team,
+
+Paramark’s goal of making rigorous measurement and experimentation practical for marketing teams is compelling to me. My background combines 14+ years of Python/backend and platform engineering with product-facing data work: at Showroom Logic I built distributed ingestion and reporting workflows, SQL-backed products, and a campaign-management system using a ranking algorithm and A/B testing. I’ve also developed APIs and production services with PostgreSQL, GCP, and Kubernetes, and enjoy working closely with users to turn broad goals into clear, reliable software. I’d bring that blend of data engineering, product judgment, and end-to-end ownership to Paramark.
+
+Best,
+John Curran
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+---
+
+Gap analysis — review only; do not include in the application
+
+- Direct fit: Python, PostgreSQL, GCP, Kubernetes, APIs, distributed ETL/reporting, campaign ranking, and A/B testing are documented. The official role asks for 8+ years, full-stack ownership, customer focus, and some familiarity with statistics/experimentation; the résumé supports relevant adjacent evidence.
+- Gaps: TypeScript and FastAPI/taskiq depth are not established. React/JavaScript is documented, but the required full-stack level should be confirmed. The résumé does not claim professional data-science or statistical-modeling ownership.
+- Location: employer page lists remote U.S.; no application email was listed. Attach the current résumé and confirm any form questions before submission.
+
+Original HN post — reference only (short excerpt; complete factual summary follows)
+“Looking for 8+ years, full-stack. Some exposure to statistics, experimentation, or A/B testing helps.”
+Source: https://news.ycombinator.com/item?id=50718847
+
+Full post details, paraphrased — reference only: Paramark’s L4 Software Engineer role is full-time, remote within the U.S. or hybrid in San Francisco, with a stated $199K–$249K salary plus equity. The company builds a marketing-spend optimization product that ingests customers’ marketing-channel data and trains open-source models for measurement and experimentation. The post describes a four-engineer product team, end-to-end project ownership from high-level goals, an approximately 16-person company founded in 2023, $8M raised from Greylock, and cash-flow-positive operations. Benefits mentioned include four weeks of PTO, federal holidays, and medical/dental/vision coverage. The desired profile is 8+ years full-stack; statistics, experimentation, or A/B testing exposure is helpful. Listed technologies include TypeScript, React, Python, PostgreSQL, Google Cloud, Kubernetes, FastAPI, and taskiq. The process includes an intro call, technical phone screen, and a one-day San Francisco onsite, with travel covered for remote candidates. The CTO says they personally read applications and invites questions on HN.

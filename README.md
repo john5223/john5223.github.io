@@ -33,5 +33,9 @@ npm run resume:generate:python
 
 The Python implementation uses only the standard library. Set `PYTHON_BIN` if Python 3 is not available as `python3`. Both commands update `public/JohnCurranJr-Resume-2026.docx` and `public/JohnCurranJr-Resume-2026.pdf`. Apple Pages exports the PDF on macOS; headless LibreOffice exports it on Linux. PDF pagination can differ between these applications, so review both generated files before committing. If LibreOffice is installed as `soffice` rather than `libreoffice`, set `LIBREOFFICE_BIN=soffice` when running the script.
 
+## Find job leads in Gmail
+
+See [scripts/find-inbox-jobs.md](scripts/find-inbox-jobs.md) for a read-only inbox scanner that ranks potential job emails against the portfolio's experience. It supports offline `.eml` files and never sends email or applies for jobs.
+
 
 Based on https://github.com/RyanFitzgerald/devportfolio?tab=readme-ov-file

@@ -1,0 +1,33 @@
+APPLIED
+
+
+To: vance@blackbird.us
+Subject: Senior Full-Stack Engineer — John Curran
+
+Hi Vance,
+
+I’m interested in Blackbird’s Senior Full-Stack Engineer opportunities. I’m a senior software and platform engineer with 14+ years of experience building and operating production web products, backend APIs, data workflows, and cloud infrastructure. I enjoy owning work from problem definition through implementation and production support, especially on small teams where engineers stay close to the product.
+
+At Showroom Logic, I led Flask and Django backend development, built SQL-backed reporting interfaces, and helped develop a distributed hosting platform for thousands of dealer websites. More recently, I’ve delivered React administration workflows alongside secure Python services and API integrations. My hands-on experience includes Python, JavaScript/React, PostgreSQL, MySQL, AWS, Docker, and Kubernetes, along with Go and CI/CD automation.
+
+My resume is available at https://johncurranjr.com/resume. LinkedIn: https://www.linkedin.com/in/john-curran-77957b39. Portfolio: https://johncurranjr.com. GitHub: https://github.com/john5223.
+
+I’d be glad to share more about the products I’ve built and learn what kinds of projects your team expects to take on next.
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Original job post
+
+Blackbird | Dev Shop | Remote (US only) | Contract
+
+Blackbird builds web, mobile, and IoT products for startups and innovative companies. The company uses small, experienced teams with substantial autonomy and a collaborative, low-bureaucracy culture. Projects typically last 3–12 months and usually require about 35 hours per week.
+
+They are looking for senior full-stack engineers, CTO consultants, and data scientists. They value strong technical skills and communication. The typical stack is TypeScript, React, Postgres, and AWS, though projects vary. The role suits people who like moving quickly, working on greenfield products, and building from the ground up.
+
+Application: Email vance@blackbird.us with a resume, LinkedIn, and a short note explaining fit. Applicants must be U.S.-based and have 5+ years of engineering experience.
+
+Source: Hacker News “Who is Hiring?” November 2026 post.

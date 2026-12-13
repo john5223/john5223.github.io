@@ -1,0 +1,29 @@
+To: jobs@relevant.healthcare
+Subject: Lead Engineer - John Curran
+
+Hello Relevant team,
+
+I’m interested in the Lead Engineer role. I have 14+ years of experience building production backend services, APIs, data pipelines, and cloud platforms, primarily with Python and Go. At Showroom Logic, I led Flask/Django backend development with SQLAlchemy and PostgreSQL/MySQL and built distributed ETL and reporting systems. More recently, I’ve delivered cross-service APIs and authentication workflows, Kubernetes deployments, Terraform/GitOps automation, and production CI/testing improvements.
+
+I’ve also independently built a candlestick-pattern analysis and reporting application end to end. Its Flask API and PostgreSQL data model support historical outcome scoring and symbol- and industry-level analysis; Celery workers backed by Redis collect market data and run parallel analyses, with reports combining charts, news, and analyst ratings. That work strengthened my experience carrying data from ingestion and persistence through analysis into useful reporting. Project: https://john5223.github.io/patterns
+
+I’m comfortable working from an open-ended domain problem, investigating how data and services behave, and making maintainability and operational reliability part of the solution. My professional experience is strongest in Python/Go and platform/backend work; I have not used Rails as a primary stack and would be learning the healthcare-center domain. I’d welcome a conversation about where that background could best support Relevant’s product and engineering team.
+
+I learned about the role through Hacker News’ December “Who Is Hiring?” thread. giraffe thermos
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Review notes — do not send below this line
+
+- **Role/application:** https://relevant.healthcare/jobs/lead-engineer/
+- **Checked:** December 9, 2026. Employer page says 100% remote across the U.S. and Canada, base $165K–$190K plus significant equity/benefits. Apply by email to jobs@relevant.healthcare, exact subject “Lead Engineer”; attach résumé, provide a professional link, say where the role was found, and include the exact phrase “giraffe thermos.”
+- **Fit:** Go/Python backend, production services, PostgreSQL, data pipelines, APIs, platform tooling, Terraform/GCP, and architecture ownership are supported. Role asks for technical stewardship, mentoring, strong writing, and product/domain leadership. Formal people-management/mentorship scope and healthcare-specific experience are not established; describe technical leadership only through verifiable project examples.
+- HN source: https://news.ycombinator.com/item?id=50716606

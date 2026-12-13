@@ -1,0 +1,28 @@
+Apply online: https://github.com/gristlabs/frame-order
+Role details: https://www.getgrist.com/job-software-engineer/ (page returned 403 during review)
+
+Software Engineer — Grist
+
+Hello Grist team,
+
+I’m drawn to Grist’s mission of making structured data useful to people who need more flexibility than a conventional spreadsheet provides. At Showroom Logic, I led Flask/Django development for SQL-backed reporting products and built distributed ETL; elsewhere I’ve developed Python APIs and integrations around PostgreSQL/MySQL data. I enjoy building products that make complex workflows easier to understand, and I’d be interested in bringing that backend/data experience to Grist while contributing to its open-source application. I’ll follow the frame-order exercise and the HN poster’s instructions for sharing the result.
+
+Best,
+John Curran
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+---
+
+Gap analysis — review only; do not include in the application
+
+- Direct fit: Python, SQL, PostgreSQL/MySQL, APIs, reporting products, and distributed ETL are documented. JavaScript/React experience is also listed.
+- Gaps/conditions: TypeScript and Node.js depth are not established in professional work. The HN post says no visa sponsorship; work authorization must be confirmed before applying. Grist’s job page returned HTTP 403, but a reply from the HN poster said the role was open and explained that adding grist-hiring as a collaborator on the puzzle repo sufficed; the follow-up is https://news.ycombinator.com/item?id=50729599. No application email was listed.
+
+Original HN post — reference only (short excerpt; complete factual summary follows)
+“To apply, there’s a puzzle… TypeScript, Node.js, Python, SQL. No visa sponsorship.”
+Source: https://news.ycombinator.com/item?id=50716993
+
+Full post details and follow-up, paraphrased — reference only: Grist Labs advertised a full-time Software Engineer role in New York or remote, with HN-posted compensation of $100K–$120K plus equity. The work is on Grist, an open-source relational spreadsheet. Applicants are asked to complete the frame-order puzzle; the post links to the puzzle repository, Grist’s core repository, and the employer’s job page. The listed stack is TypeScript, Node.js, Python, and SQL, and the poster states that visa sponsorship is unavailable. In a later HN reply, after an applicant reported the application form would not load, the poster said the role remained open and that adding `grist-hiring` as a collaborator on the private puzzle repository was sufficient to get the work into their system; the poster also suggested placing a résumé in the repository and noting the form issue. See the follow-up: https://news.ycombinator.com/item?id=50729599.

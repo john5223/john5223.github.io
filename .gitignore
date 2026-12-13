@@ -1,3 +1,5 @@
 .astro
 node_modules/
+.venv/
 .DS_Store
+scripts/job-application-autofill/application-answers.local.json

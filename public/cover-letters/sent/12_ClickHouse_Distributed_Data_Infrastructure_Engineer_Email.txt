@@ -1,0 +1,30 @@
+To: manish.gill@clickhouse.com
+Subject: Distributed Data Infrastructure Engineer — John Curran
+
+Hello Manish,
+
+I’m drawn to the role’s combination of stateful systems, autoscaling, and production ownership. I’ve built and supported backend/data services with Go, Kubernetes, PostgreSQL, Kafka, and Snowflake, and have participated in production incident response. My platform experience includes working on Rackspace’s Private Cloud Quality Engineering team: I built a provisioning API for PXE-booting Linux hosts, worked with OpenStack Neutron networking/IPAM, and automated OpenStack tests covering Cinder storage backends. At BrainGu, I deployed Platform One’s RKE2/Big Bang Kubernetes platform into Cloud One (AWS GovCloud), with Terraform/GitOps-managed infrastructure and CSI storage across staging, test, and production. As a project example, I built a candlestick-pattern analysis and reporting application: a Flask API and PostgreSQL/TimescaleDB store support historical analysis, while Celery workers use Redis to collect market data and run parallel analyses. This demonstrates data workflow design across ingestion, storage, asynchronous processing, and reporting; it is not the same as operating a distributed database or cache fleet at ClickHouse Cloud scale. I’d welcome a conversation about whether my cloud-platform and data-systems experience could be useful to your team.
+
+Best,
+John Curran
+curran736@gmail.com
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+Candlestick project: https://john5223.github.io/patterns
+
+-------------------
+
+Gap analysis — review only; do not include in the email
+
+- Direct/adjacent fit: Go, Kubernetes, PostgreSQL/TimescaleDB, Kafka, production data pipelines, production troubleshooting/on-call, Rackspace Private Cloud/OpenStack provisioning and testing, and Platform One deployment into AWS GovCloud are documented.
+- Major gaps: The role explicitly seeks production database SRE or distributed-cache operations experience, stateful-system on-call, and low-level controller/cache/database debugging. The résumé does not establish database/cache fleet ownership, ClickHouse internals, custom Kubernetes controllers, or the role’s scale. Ask the hiring manager whether adjacent data-platform and SRE experience is suitable.
+- Project evidence: The candlestick application demonstrates PostgreSQL/TimescaleDB, ingestion, Celery/Redis workers, and analysis/reporting in a personal project. It does not establish production database SRE, distributed-cache fleet operations, ClickHouse internals, or stateful-system on-call at ClickHouse Cloud scale.
+- Status: The HN post is the role-specific source and gives this email as the hiring-manager contact. The current ClickHouse careers page did not expose this exact role in its rendered listings; verify that the role remains open and ask for the official job/application link.
+
+Original HN post — detailed summary (paraphrased), reference only
+
+ClickHouse advertised a full-time, remote U.S./EU Distributed Data Infrastructure Engineer opening at Senior, Staff, or Principal level. The hiring manager leads the team responsible for autoscaling and distributed caching in ClickHouse Cloud, a real-time analytical database/data warehouse. The team profile includes distributed-systems research, Kubernetes/controller and kcp experience, Linux administration, and familiarity with systems such as Cassandra, etcd, and memory allocators. The manager values engineers who investigate below abstractions, have operated the systems they built (especially stateful systems on-call), communicate through design documents or technical writing, and use fleet data, simulations, forecasting, or ML to guide decisions. The work includes autoscaling a large fleet of stateful database services, building a multi-tenant distributed cache over object storage, and maintaining ClickHouse-based internal data infrastructure. Required experience includes strong Go, Kubernetes, and distributed systems, production database SRE or distributed-cache operations, and on-call debugging of live infrastructure/database/cache issues. The manager explicitly says generic DevOps alone is not the target. Applicants are asked to email manish.gill [at] clickhouse [dot] com and include a link to something they wrote or built, which the manager says is more informative than a CV. The post links to technical articles on make-before-break scaling, a two-window recommender, reactive scaling, an HPTS 2026 talk, and a distributed S3 cache.
+
+Source and author: https://news.ycombinator.com/item?id=50733954

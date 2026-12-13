@@ -66,7 +66,7 @@ export const siteConfig = {
       configuration: ["Helm Charts", "Zarf Packages"],
       languages: ["Python", "Go"],
       bullets: [
-        "Deployed RKE2 clusters for a lab of over 50 servers, and deployed services with Helm, Flux, and Argo CD; built GitLab/GitHub pipelines and <a target=_blank href='https://zarf.dev/'>Zarf</a> packages for offline IDS deployments.",
+        "Helped build a next-generation IDS platform for offline deployments; deployed RKE2 clusters and services with Helm, Flux, and Argo CD, and built GitLab/GitHub pipelines and <a target=_blank href='https://zarf.dev/'>Zarf</a> packages for disconnected environments.",
         "Supported DCO Core on <a target=_blank href='https://github.com/DoD-Platform-One/bigbang'>BigBang</a>; packaged Zeek, Suricata, Arkime, and Elasticsearch for disconnected environments.",
         "Automated bare-metal provisioning with Canonical MAAS, PXE, and Packer images; integrated Dell OS10 switch configuration into Django/Celery deployment tools.",
         "Deployed Airflow and contributed workflows for machine-learning applications detecting network-traffic anomalies.",
@@ -91,8 +91,8 @@ export const siteConfig = {
       title: "DevSecOps Platform Engineer",
       dateRange: "December 2020 - December 2021",
       bullets: [
-        "Supported the Air Force LevelUp program by deploying RKE2 Kubernetes platforms aligned with the DoD DevSecOps Reference Architecture using <a target=_blank href='https://github.com/DoD-Platform-One/bigbang'>BigBang</a>, Flux, and Argo CD.",
-        "Managed AWS infrastructure with Terraform and GitOps, integrated CSI drivers, and partnered with application teams to deploy across staging, test, and production clusters."
+        "Supported Air Force LevelUP by deploying the Platform One RKE2/<a target=_blank href='https://github.com/DoD-Platform-One/bigbang'>BigBang</a> Kubernetes platform into Cloud One (AWS GovCloud), aligned with the DoD DevSecOps Reference Architecture and using Flux and Argo CD.",
+        "Managed supporting AWS GovCloud infrastructure with Terraform and GitOps, integrated CSI drivers, and partnered with application teams to deploy across staging, test, and production clusters."
       ],
     },
     {
@@ -101,7 +101,7 @@ export const siteConfig = {
       title: "Senior DevOps Architect",
       dateRange: "October 2018 - December 2020",
       bullets: [
-        "Supported the Air Force Research Laboratory CVAH program; built 10 deployable interceptor kits with 7–10 servers each for load testing and deployed Zeek, Suricata, and Arkime in Kubernetes/CRI-O.",
+        "Supported the Air Force Research Laboratory CVAH program in a lab of more than 50 servers; built 10 deployable interceptor kits with 7–10 servers each for load testing and deployed Zeek, Suricata, and Arkime in Kubernetes/CRI-O.",
         "Automated Redfish hardware discovery, PXE boot, and power control in CI; configured Cisco/Dell switches, out-of-band and Ixia packet-broker routing, pfSense, and per-kit DNS.",
         "Configured OpenVPN/IPsec access for remote sensors; maintained Jenkins and Ansible build automation and tested IDS detection with Verodin/BreakingPoint.",
         "Built a 10 Gb/s traffic-generation solution and measured 6 Gb/s packet-capture throughput with tcpdump; generated up to 10 Gb/s with DPDK Pktgen, MoonGen, and BreakingPoint.",

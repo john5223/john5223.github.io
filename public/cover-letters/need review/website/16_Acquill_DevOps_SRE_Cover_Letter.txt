@@ -1,0 +1,14 @@
+DevOps / Site Reliability Engineer — Acquill
+
+Dear Acquill team,
+
+I’m interested in helping make Acquill’s service, releases, and customer data dependable during the periods when accounting firms rely on it most. My background includes 14+ years across production software and platform operations, with Linux, Docker, Kubernetes, Terraform, CI/CD, cloud infrastructure, monitoring, and incident troubleshooting. At BrainGu, I managed Terraform and GitOps-supported AWS infrastructure for Kubernetes deployments; at Red Knight, I automated disconnected-environment delivery with Helm, Flux, Argo CD, and CI pipelines. I’ve also worked across backend services and production support, so I’m comfortable tracing failures across application, infrastructure, and network layers and following through on reliability improvements.
+
+The role’s emphasis on deployment pipelines, monitoring, backups, and operational ownership fits the work I’ve done. My documented infrastructure-as-code experience is Terraform rather than Fly.io-specific configuration, and I haven’t owned Windows code-signing or desktop release infrastructure; I would bring the platform foundation and ramp up on those parts of Acquill’s stack.
+
+Best,
+John Curran
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223

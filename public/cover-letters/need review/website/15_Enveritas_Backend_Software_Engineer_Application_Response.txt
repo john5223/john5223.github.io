@@ -1,0 +1,7 @@
+Application field: “Why do you want to work with us?”
+
+I’m interested in Enveritas because its engineering work applies careful data systems to a concrete sustainability and livelihood problem. I have 14+ years of experience building Python backends, PostgreSQL applications, APIs, distributed ETL, and production infrastructure, including Flask/Django services, Kafka pipelines, Docker, AWS, and Terraform. I’m comfortable investigating inconsistent data, clarifying ambiguous requirements with non-technical partners, and improving validation and operational reliability. I’d be glad to bring that experience to the EUDR workflow and learn its geospatial domain; I have not claimed prior PostGIS experience. RSv3.
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223

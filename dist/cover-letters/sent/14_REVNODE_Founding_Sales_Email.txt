@@ -1,0 +1,31 @@
+To: sales@revnode.com
+Subject: Founding Sales — John Curran
+
+
+Hello REVNODE team,
+
+I’m reaching out about the Founding Sales opportunity. I’m a software and platform engineer with 14+ years of experience delivering custom software and working through technical requirements with product and engineering stakeholders. The opportunity to help a long-running custom software business build a repeatable client pipeline is interesting to me.
+
+I want to be transparent that I have not held a dedicated sales role and can’t claim a record of sourcing and closing $50K+ contracts. My strongest contribution is understanding software delivery end to end—Python/Go services, web applications, APIs, cloud infrastructure, and deployments—and communicating technical options clearly. If you are open to a founding role that combines technical discovery with learning the sales process, I’d be interested in discussing expectations, lead generation, commission terms, and how the role is supported. I understand the compensation described is commission-only at 20%.
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Original job post
+
+REVNODE | Founding Sales (Founding AE) | Remote (US) | Part-time or Full-time | 1099
+
+We build custom software solutions for all industries, for companies of all sizes. AI, embedded, sass, all of it. Business has been around for 11 years. Everything up to this point has been direct referral or through agencies. You'll be building out the sales department from zero. You will be supported to the best of my ability. This is a good role for someone who wants to build something from scratch and knows what they're doing. Expectation is that you own the entire relationship with the client, make sure they are happy, etc. Minimum contract size is $50k. Capability statement here: https://www.revnode.com/docs/capability_statement.pdf
+
+Commission only at 20%.
+
+Email sales@revnode.com
+
+Source: https://news.ycombinator.com/item?id=50342365

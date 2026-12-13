@@ -1,0 +1,9 @@
+# Enveritas — Backend Software Engineer (Python/Postgres)
+
+- **Status:** Application response drafted for review; not submitted. The current Greenhouse form does not show a dedicated cover-letter field, so the companion `.txt` contains a response for “Why do you want to work with us?” rather than an email or upload letter.
+- **Role/application:** https://job-boards.greenhouse.io/enveritas/jobs/4006514008 · https://enveritas.org/jobs/backend-software-eng/
+- **Checked:** December 9, 2026. Active, full-time, remote/global. U.S.-based base range $135K–$155K; outside-U.S. pay/benefits are localized.
+- **Fit:** Direct evidence for Python, Flask/Django, PostgreSQL, AWS, Docker/Linux, Terraform, backend APIs, ETL, data validation, and production troubleshooting. PostGIS/geospatial query work is not established; do not imply it.
+- **Form requirement:** The form explicitly says to include `RSv3` in “Why do you want to work with us?” The draft does. Other required items include the applicant’s opinion of an Engineering & Data Group stories page, whether the role/team page was reviewed, Python/Linux-AWS/PostgreSQL experience selections, years of full-time software engineering, core-hours availability (10 a.m.–2 p.m. ET weekdays), legal work location/eligibility, sponsorship, and source. Optional prompts ask learning sources and questions for the team.
+- **Unresolved personal/response items:** The stories-page link returned 403 when checked, so review it personally and write the opinion response. Confirm legal work eligibility/sponsorship and ability to attend the specified overlap. Use truthful selections for experience dropdowns. The form says applications without the story-page opinion will not be reviewed.
+- **Interview/process note:** Employer describes four conversations over four to six weeks plus about four hours of preparation and requests three references.

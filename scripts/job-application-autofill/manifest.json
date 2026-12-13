@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Job Application Autofill (Local)",
+  "version": "0.8.0",
+  "description": "Fill supported application fields and attach a user-selected resume. Never handles passwords or submits forms.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "optional_host_permissions": ["https://jobs.ashbyhq.com/*"],
+  "action": {
+    "default_title": "Fill known application details",
+    "default_popup": "popup.html"
+  }
+}

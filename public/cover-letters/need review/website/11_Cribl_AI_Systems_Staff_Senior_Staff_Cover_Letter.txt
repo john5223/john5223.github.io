@@ -1,0 +1,35 @@
+Apply online: https://tally.so/r/jeQ5J9
+Tally form note: The form asks for an “interesting problem” and résumé/CV; it does not show a dedicated cover-letter field.
+
+Staff / Senior Staff Software Engineer, AI Systems — Cribl
+
+Hello Cribl team,
+
+Cribl’s work on high-throughput, multi-cloud AI inference and enterprise telemetry is compelling because it combines distributed systems with production reliability. My documented experience includes Python and Go services, Kafka pipelines, PostgreSQL/Snowflake data flows, Kubernetes platforms, cloud infrastructure, and incident troubleshooting. At ManTech, I built traffic-generation and packet-capture systems for IDS load testing; at JumpCloud, I supported production event pipelines and on-call response. I have not operated LLM inference or model-serving systems in production, but I can bring a strong systems foundation and would be interested in discussing where that background could help your team.
+
+Best,
+John Curran
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+---
+
+Suggested response to the form’s “What’s an interesting problem you’ve worked on?” prompt
+
+At ManTech, I built a 10 Gb/s traffic-generation setup for an IDS load-testing environment and measured 6 Gb/s packet-capture throughput. The work required reasoning across traffic generation, packet routing, capture, and the deployed Zeek/Suricata/Arkime services, rather than treating performance as an application-only problem.
+
+---
+
+Gap analysis — review only; do not include in the application
+
+- Direct/adjacent fit: distributed backend systems, telemetry/data pipelines, Go/Python, Kafka, Kubernetes, cloud infrastructure, observability, production troubleshooting, and on-call are documented.
+- Major gaps: production LLM inference, model serving/routing, prompt caching, evaluation/benchmarking infrastructure, and agent/MCP platform ownership are not established. Do not equate GitHub Copilot use or ML workflow support with production AI platform experience.
+- The hiring-manager HN post is the role-specific source. The Tally form is live; Cribl’s general careers page did not expose a matching opening during review. Confirm the role is still active and U.S.-remote before submitting.
+
+Original HN post — reference only (short excerpt; complete factual summary follows)
+“I’m particularly interested in engineers with strong distributed systems, backend infrastructure, or ML systems backgrounds…”
+Source: https://news.ycombinator.com/item?id=50740610
+
+Full post details, paraphrased — reference only: Cribl’s engineering manager for AI Systems advertises a full-time U.S.-remote Staff/Senior Staff Software Engineer role. Cribl builds distributed infrastructure for collecting, transforming, routing, and analyzing enterprise telemetry; this team is building AI infrastructure for Cribl and its customers. The listed challenges include high-throughput multi-cloud LLM inference; routing models across providers to balance quality, latency, and cost; inference optimization, prompt caching, and token efficiency; model serving, benchmarking, and evaluation; MCP and agentic systems; and AI-workload reliability, security, and observability at enterprise scale. The post notes Cribl’s StreamAI enterprise AI gateway and close work with its AI Research team. It says the hiring manager is especially interested in distributed-systems, backend-infrastructure, or ML-systems engineers, promises technical ownership, and asks candidates to apply through the linked Tally form.

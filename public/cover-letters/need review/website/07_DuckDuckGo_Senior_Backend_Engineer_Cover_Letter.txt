@@ -1,0 +1,28 @@
+Apply online: https://jobs.ashbyhq.com/duck-duck-go/53022b02-da3d-4fda-8273-c897d27ed50d/application
+
+Senior Backend Engineer — DuckDuckGo
+
+Hello DuckDuckGo team,
+
+I’m interested in the Senior Backend Engineer role because it combines privacy-focused products, backend systems, and clear ownership from project scope through production. My experience includes Python and Go services, APIs, SQL-backed products, event pipelines through PostgreSQL/Kafka/Snowflake, production debugging, and on-call. I have also used Node.js and GitHub Copilot as part of my development workflow. I’d bring that foundation to user-facing backend work.
+
+Best,
+John Curran
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+---
+
+Gap analysis — review only; do not include in the application
+
+- Direct fit: senior backend engineering, Go/Python, Node.js exposure, APIs, PostgreSQL, Kafka, production operations, on-call, and product ownership are documented.
+- Material gaps: Perl 5 is part of the role’s stack but is not documented. The posting values production ML and requires daily AI-tool use plus evaluation practices; the résumé documents Copilot-assisted development, not production model evaluation or LLM-as-judge systems. It also seeks experience at consumer-product scale; thousands of dealer sites and platform work are relevant analogies, not proof of services used by millions.
+- Current official listing: remote U.S. is available; compensation is $190,500 annual compensation plus equity. The application is an Ashby form. Confirm any personal eligibility/sponsorship questions and expected twice-yearly travel before submission.
+
+Original HN post — reference only (short excerpt; complete factual summary follows)
+“All of our roles are fully-remote, except where specific locations are noted.” The post links the Senior Backend Engineer opening.
+Source: https://news.ycombinator.com/item?id=50720036
+
+Full post details, paraphrased — reference only: DuckDuckGo describes itself as a remote-first online-protection company of more than 400 people, founded in 2008 and profitable since 2014, with a mission to raise the standard of trust online. It says millions use its browser on Mac, Windows, iOS, and Android, along with its search engine and subscription, and notes that it also offers optional private AI products. The post emphasizes a culture of trust and empowered project ownership, then links to openings including Senior Web Security Engineer (Browser Platform), Senior Backend Engineer, Senior Privacy Engineer, Senior Data Scientist, finance, marketing, and partnerships roles, plus the general hiring page. It says roles are remote except where specific locations are noted. The selected Senior Backend Engineer link and current terms are at the application URL above.

@@ -1,0 +1,38 @@
+APPLIED
+
+To: jobs+infra@fly.io
+Subject: Infrastructure Operations Engineer
+
+Hello Fly.io team,
+
+I’m interested in the Infrastructure Operations Engineer role. I’m a senior platform and software engineer with 14+ years of experience across Linux, networking, cloud infrastructure, production services, and incident troubleshooting. The hands-on, cross-layer nature of this work is a strong match for my background.
+
+At ManTech, I automated bare-metal discovery, PXE boot, and power control; configured switches, packet-broker routing, DNS, and VPN access; and built a 10 Gb/s traffic-generation setup while measuring packet capture at 6 Gb/s. At Red Knight, I deployed and troubleshot Kubernetes-based systems and automated provisioning for disconnected environments. I’ve also worked on production Python and Go services, CI/CD, and on-call response, and I’m comfortable moving between application behavior, Linux hosts, networks, and hardware constraints to find the actual failure.
+
+I’m drawn to Fly.io’s operational ownership and the expectation that infrastructure engineers understand and improve the software behind the platform. My experience is strongest in Python, Go, Linux, Kubernetes, cloud infrastructure, and network troubleshooting; I’m also comfortable learning a new internal stack.
+
+GitHub: https://github.com/john5223
+Location: San Antonio, TX
+Favorite fancy beverage: Whiskey Sour with Blantons
+
+My resume is available at https://john5223.github.io/JohnCurranJr-Resume-2026.pdf, and my portfolio is at https://john5223.github.io. I’d be glad to try a work sample and discuss how I approach production incidents and infrastructure problems.
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Original job post
+
+Fly.io — Infrastructure Operations Engineer
+
+Fly.io runs customer workloads on a global fleet of its own hardware and is hiring for its infrastructure operations team. The role centers on hands-on incident management: investigating server, hosting-stack, Linux, hardware, and networking failures, coordinating responders across teams and upstream providers, and keeping the fleet healthy as it scales.
+
+The role requires software development experience and willingness to learn the company’s internal infrastructure-as-code stack and languages. Candidates should be comfortable with Linux networking and routing, operational telemetry (including Prometheus/OpenTelemetry), Linux performance measurement, hardware and networking, and calm communication during incidents.
+
+The position is senior-level, remote in listed hiring countries including the U.S., with a stated salary of $190,000 plus equity and benefits. Fly.io’s process uses work-sample challenges.
+
+Application instructions: Email jobs+infra@fly.io. Include your location (country/state), GitHub username, and a favorite fancy beverage; the company says emails missing those details may not receive a response.
+
+Source: https://fly.io/jobs/infra-engineer/

@@ -1,0 +1,21 @@
+APPLIED
+
+
+
+Subject: Senior Solution Engineer (Observability & Linux) — John Curran
+
+Dear VictoriaMetrics Hiring Team,
+
+I’m interested in the Senior Solution Engineer role because it brings together Linux systems, observability, and hands-on technical problem solving. I’m a senior platform and software engineer with 14+ years of experience across production services, infrastructure, and distributed systems, and I’m drawn to VictoriaMetrics’ work on high-performance open-source observability.
+
+My background includes operating and troubleshooting complex Linux environments. At ManTech, I supported Air Force Research Laboratory systems in a lab of more than 50 servers, deployed Zeek, Suricata, and Arkime, and built traffic-generation and packet-capture systems, measuring capture throughput at 6 Gb/s. At Red Knight, I helped build an intrusion-detection platform for disconnected deployments, packaging services such as Zeek, Suricata, Arkime, and Elasticsearch for Kubernetes-based environments. These experiences required working across applications, hosts, networks, and deployment infrastructure to understand and resolve operational problems.
+
+I’ve used Grafana and Loki to monitor services and clusters, investigate errors, outages, and performance issues, and create log-derived metrics; I’ve also diagnosed production issues using Datadog, Kibana, and deployment logs. I bring hands-on Python and Go experience alongside Kubernetes, Docker, and infrastructure automation.
+
+I would bring a practical, engineering-first approach to customer discovery and solution design: understand the workload and constraints, build and demonstrate an appropriate solution, and work with product and development teams to close technical gaps. I enjoy getting into the details—from instrumentation and Linux behavior to deployment architecture—and explaining findings clearly so teams can make sound operational decisions.
+
+I’d welcome the opportunity to discuss how my Linux, observability, and distributed-systems experience could help VictoriaMetrics’ customers get reliable, actionable visibility from their infrastructure. My resume is attached, and more about my work is available at https://john5223.github.io and https://github.com/john5223.
+
+Best,
+John Curran
+curran736@gmail.com

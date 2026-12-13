@@ -1,0 +1,21 @@
+To: careers@serpapi.com
+Subject: Application for Senior Fullstack Engineer from website
+
+Dear SerpApi Hiring Team,
+
+I’m applying for the Senior Fullstack Engineer role. I’m a senior software and platform engineer with 14+ years of experience building, deploying, and supporting production APIs, backend services, data pipelines, and web applications. I’m drawn to SerpApi’s engineer-led, remote-first culture and the challenge of keeping dependable search products working as external systems change.
+
+My background is strongest in Python and Go, with experience in JavaScript, Flask, Django, SQL databases, Redis, and Celery. At Showroom Logic, I led backend development for Flask and Django applications, built reporting APIs and distributed ETL workflows, and helped operate a platform serving thousands of dealer websites. In recent roles, I’ve delivered secure service integrations and web admin workflows, supported CI/CD and cloud deployments, and troubleshot production issues across application and infrastructure layers.
+
+I value straightforward, well-tested code, careful investigation, and clear documentation. I’m comfortable reviewing code, collaborating across teams, and learning unfamiliar systems. While SerpApi’s current Ruby on Rails and MongoDB stack differs from my primary production stack, the underlying work—building APIs and features, diagnosing issues, testing changes thoroughly, and improving a live service—is familiar, and I’m ready to ramp up.
+
+My resume is attached. I’d welcome the opportunity to discuss how my backend, full-stack, and production engineering experience could contribute to SerpApi.
+
+Thank you for your consideration.
+
+Best,
+John Curran
+curran736@gmail.com
+-------------------
+Role: Senior Fullstack Engineer — SerpApi
+Source: https://serpapi.com/careers/senior-fullstack-engineer

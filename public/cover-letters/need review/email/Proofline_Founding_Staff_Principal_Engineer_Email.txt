@@ -1,0 +1,40 @@
+DRAFT
+
+To: careers@proofline.sh
+Subject: Founding Staff / Principal Engineer — John Curran
+
+Hello Proofline team,
+
+I’m interested in the Founding Staff / Principal Engineer role. I’m a hands-on software and platform engineer with 14+ years of experience building production APIs, cloud infrastructure, data pipelines, and user-facing products. Proofline’s focus on connecting code changes with Terraform, cloud configuration, and deployment evidence is compelling to me because it sits at the intersection of application engineering and the operational systems I’ve spent much of my career building and supporting.
+
+My experience includes Python and Go services, PostgreSQL, React workflows, asynchronous workers, and cloud infrastructure across AWS and GCP. At BrainGu, I deployed Platform One’s RKE2/Big Bang Kubernetes platform into Cloud One (AWS GovCloud), managing supporting infrastructure with Terraform and GitOps and integrating CSI storage across staging, test, and production. I’ve also built secure, multi-service authentication and authorization flows, production API integrations, and CI/CD automation. At Showroom Logic, I led Flask and Django backend development and built distributed ETL and reporting systems. I’m comfortable taking an ambiguous user problem through design, implementation, testing, and operation.
+
+I use GitHub Copilot in my engineering workflow and remain responsible for reviewing and validating changes. I’m interested in applying that experience to developer tooling and AI-assisted engineering, while being candid that my documented AI use is coding assistance rather than a production AI review product. I also have not yet built a feature in Proofline’s repositories; I plan to submit a focused code contribution before this application is sent, as requested.
+
+Relevant work:
+- Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+- Portfolio: https://john5223.github.io
+- GitHub: https://github.com/john5223
+- Proofline PR: [Add pull request URL before sending]
+
+I’m based in San Antonio, TX, USA, and can discuss the role’s regular Berlin travel requirement and time-zone overlap. I’d welcome a conversation about how my software, cloud, and platform background could contribute to Proofline’s product.
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Original job post
+
+Proofline — Founding Staff / Principal Engineer
+
+Proofline is building an infrastructure-aware AI code reviewer that checks code changes against Terraform, live cloud environments, and deployment evidence to help catch deployment failures before production.
+
+The role is a hands-on founding engineering position owning SaaS architecture, cloud integrations, developer tools, and end-to-end product workflows. The company is looking for 10+ years of software experience, production SaaS architecture, Terraform and AWS/GCP infrastructure, PostgreSQL, asynchronous pipelines, React/TypeScript, product judgment, and an AI-native coding workflow. Rust is part of the stack but is not required.
+
+Location: Remote worldwide, with Berlin time-zone overlap preferred. Regular Berlin travel is required; no visa sponsorship is available. Compensation is localized base salary plus founding-team equity.
+
+Application instructions: Make a meaningful feature contribution (not documentation-only) to one of the Proofline open-source repositories, open a review-ready PR, then email careers@proofline.sh with the PR link, role title, and a short introduction.
+
+Source: https://proofline.sh/careers/founding-staff-principal-engineer/

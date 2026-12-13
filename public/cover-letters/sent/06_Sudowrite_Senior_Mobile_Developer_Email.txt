@@ -1,0 +1,45 @@
+To: mobile-job@sudowrite.com
+Subject: Senior Mobile Developer — John Curran
+
+Hello Sudowrite team,
+
+I’m interested in the Senior Mobile Developer role. I’m a software engineer with 14+ years of experience building production web applications, APIs, and data workflows, including React-based product interfaces and Python backends. Sudowrite’s goal of giving authors imaginative tools while building a sustainable, product-focused company resonates with how I like to work: close to users, thoughtful about the product, and responsible for what ships.
+
+My recent product work includes React administration workflows integrated with secure Python services and APIs. At LEXSO, I led Flask and Django backend development and delivered web applications and SQL-backed reporting interfaces. I bring hands-on JavaScript/React, backend, and production operations experience. My documented mobile experience is limited, so I would be candid about the ramp-up involved in a mobile-focused role rather than claim extensive mobile or React Native experience.
+
+I’d welcome a conversation about the mobile product, its current stack, and whether my product engineering background could be useful to the team. I found the role through Hacker News.
+
+Resume: https://johncurran.resume.sudowrite.com
+Portfolio: https://johncurran.portfolio.sudowrite.com
+GitHub: https://github.com/john5223
+
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Original job post
+
+Sudowrite | https://sudowrite.com | REMOTE (US) | PMF | PROFITABLE | Full-Time
+
+Kind, smart, low-drama people, seeking the same to help make writing tools authors dream about.
+
+Our users have published thousands of books using Sudowrite, and we're building a sustainable company, not chasing unrealistic growth targets set by VCs.
+
+- We help the next generation of storytellers tell better stories.
+- We believe the future of writing is AI & human collaboration.
+- Co-founders both had prior exits.
+
+Hiring: Senior Mobile Developer
+
+- Build imaginative tools that help writers turn ideas into stories.
+- Work across the stack: from expressive, responsive interfaces and text editing to the systems and AI infrastructure behind them.
+- You should have: Great taste and product sense, lots of agency, strong React and backend experience, and a sense of humor, adventure, and hope.
+- Compensation: $160K–$180K, equity, 401(k), profit sharing, retreats, and unlimited books.
+
+Apply Mobile: https://sudowrite.com/jobs/mobile
+
+Source: https://news.ycombinator.com/item?id=50342430
+

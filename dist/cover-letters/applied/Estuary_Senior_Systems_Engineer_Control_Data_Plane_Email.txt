@@ -1,0 +1,40 @@
+APPLIED
+
+To: careers@estuary.dev
+Subject: Senior Systems Engineer, Control & Data Plane — John Curran
+
+Hello Estuary team,
+
+I’m interested in the Senior Systems Engineer role on the Control & Data Plane team. I’m a software and platform engineer with 14+ years of experience building and operating backend services, distributed data pipelines, Kubernetes platforms, and cloud infrastructure. Estuary’s work on dependable, low-latency data movement is compelling to me because it brings together the backend, data, and operational challenges I’ve worked across throughout my career.
+
+My experience includes Go and Python services, PostgreSQL, Kafka event pipelines, Celery/Redis distributed workers, and production systems on Kubernetes and cloud platforms. At JumpCloud, I worked on osquery event pipelines flowing through PostgreSQL, Kafka, and Snowflake. At Showroom Logic, I built distributed ETL and reporting systems; in platform roles, I’ve deployed and troubleshot Kubernetes-based services and automated CI/CD and infrastructure workflows. I’m comfortable tracing failures across system boundaries and balancing delivery speed with reliability and maintainability.
+
+My strongest systems-language experience is in Python and Go.  I’m interested in extending my systems-programming skills and can bring a foundation in distributed services, data movement, networking, and production operations while learning Estuary’s stack.
+
+My resume is available at https://john5223.github.io/JohnCurranJr-Resume-2026.pdf. Portfolio: https://johncurran.substack.com/. GitHub: https://github.com/john5223.
+
+I’d welcome a conversation about the team’s current control- and data-plane challenges and where my experience could be useful.
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Original job post
+
+Estuary — Senior Systems Engineer (Control & Data Plane)
+
+Location: Remote / USA
+
+Estuary is a real-time data integration platform combining CDC, stream processing, and declarative configuration. This role builds the high-performance control- and data-plane backbone for distributed state, sub-second latency, and high throughput.
+
+Responsibilities include designing stream-processing, transport, orchestration, and state-management components; profiling and optimizing primarily Rust systems; solving fault-tolerance, consensus (for example Raft), and networking problems; and maintaining highly tested production systems with design reviews and mentoring.
+
+Requirements include 8+ years of backend software development focused on distributed systems or real-time infrastructure; Rust proficiency preferred, or significant Go/C/C++ experience with willingness to master Rust; experience with large-scale systems and complex distributed state; concurrency, memory-management, networking (gRPC/TCP/IP), and communication skills. CDC/Kafka/Flink, open-source contributions, and startup experience are bonuses.
+
+The posting welcomes applicants with strong systems backgrounds who do not meet every qualification. It describes remote work, competitive compensation and equity, benefits, and quarterly team offsites.
+
+Application: Email careers@estuary.dev. No additional letter prompt was specified.
+
+Source: https://estuary.dev/about/#senior-systems-engineer-control-data-plane

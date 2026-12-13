@@ -1,0 +1,45 @@
+To: marcelus@theraplug.health
+Subject: Founding CTO / Technical Lead — John Curran
+
+
+Hello Marcelus,
+
+I’m interested in discussing the Founding CTO / Technical Lead opportunity at TheraPlug. I’m a senior software and platform engineer with 14+ years of experience building production backend services, APIs, data workflows, and user-facing applications. I’ve worked across product delivery and infrastructure, and I’m comfortable helping a small team turn an evolving product scope into secure, maintainable software.
+
+At LEXSO, I led security and platform engineering, where I designed and implemented robust security architectures and streamlined deployment workflows. More recently, at Showroom Logic, I led Flask and Django backend development and built production web applications and distributed data workflows. I’ve delivered React administration workflows and Python service integrations, including authentication and authorization with Keycloak/JWT, replay protection, audit logging, and role-based access controls. I’ve also built CI and deployment workflows for Kubernetes-based services.
+
+My experience is strongest in backend, platform, and web application engineering. I have not led a mobile product, built healthcare integrations, or shipped clinical AI documentation, so I would want to understand which capabilities you expect the founding technical lead to own directly and where established services or additional specialists would support the work. I’d also want to discuss the expected time commitment and the written terms for equity and any funding-triggered salary transition.
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+I’d welcome an initial conversation about the product scope, technical priorities, and the founding team’s expectations.
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Original job post
+
+TheraPlug | Founding CTO / Technical Lead | Detroit preferred; remote considered | Equity-first, pre-funding
+
+I’m Marcelus Brice, founder of TheraPlug (https://theraplug.health/). We’re building a behavioral health platform focused on making it easier for patients to find appropriate therapists and access care through insurance, starting in Detroit.
+
+We’re looking for a hands-on technical leader who can build alongside a lean team and help recruit its founding engineers. You don’t need a previous CTO title, but you should have shipped and operated production software.
+
+The product will support iOS, Android and responsive web, including:
+
+• Patient and provider onboarding, scheduling and secure messaging. • AI-assisted therapist matching based on clinical needs, preferences, insurance and availability. • Provider credential verification and payer enrollment workflows. • Insurance eligibility checks and estimated patient costs. • Secure video sessions and clinician-reviewed AI documentation.
+
+Relevant experience includes full-stack development, mobile apps, healthcare integrations, sensitive-data security and practical AI implementation. We value clear architecture, accessible design and thoughtful use of established services.
+
+Compensation: We are pre-funding and cannot offer an immediate cash salary. We’re seeking someone interested in an equity-first founding role, with a planned transition to salary when funding supports payroll. Equity, responsibilities, time commitment and compensation triggers would be agreed in writing before work begins. Funding timing is not guaranteed.
+
+To start a conversation, email marcelus@theraplug.health with: • Products you’ve built and your specific contribution. • Relevant healthcare, security or AI experience. • Your location and realistic availability before funding. • Your interest in leading and assembling a small development team.
+
+I can share the detailed product scope and team requirements.
+
+Source: https://news.ycombinator.com/item?id=50352937

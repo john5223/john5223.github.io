@@ -1,0 +1,28 @@
+To: jobs@springshare.com
+Subject: AI/ML Developer — John Curran
+
+Hello Springshare team,
+
+I’m interested in bringing my production Python and infrastructure experience to your work adding AI functionality to library products. I’ve built backend APIs and data workflows, used Python, Docker, Linux, and AWS, and worked with operational data systems including PostgreSQL, Kafka, and Snowflake. At Red Knight, I deployed Airflow and contributed workflows used by network-anomaly ML applications, while my production support work includes diagnosing service incidents across application and infrastructure layers. I’m looking forward to learning more about LLM, RAG, and agentic AI approaches, and exploring how my experience building reliable services and data pipelines can help your team deliver them effectively.
+
+Best,
+John Curran
+curran736@gmail.com
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+-------------------
+
+Gap analysis — review only; do not include in the email
+
+- Direct fit: Python, Linux, Docker, AWS, production troubleshooting, data pipelines, and collaboration across engineering teams are documented. Airflow/ML-application workflow support is relevant but does not mean model ownership.
+- Major gaps: The HN post asks for experience building/improving ML models and workflows involving AI/ML models, LLMs, RAG, and agentic AI. Professional model training, RAG implementation, and production agent systems are not established. Be clear about that boundary.
+- The post requests at least six hours of U.S. Eastern-time overlap but does not specify eligible hiring countries. San Antonio is Central; confirm overlap and Texas eligibility before sending. The company careers page returned 404 during review, so the HN post and email are the only role-specific application source found.
+
+Original HN post — detailed summary (paraphrased), reference only
+
+Springshare is hiring a full-time or contract AI/ML Developer for its remote team. The company develops SaaS products for libraries and educational institutions and reports serving more than 7,500 institutions. The role would add AI functionality to its products and build internal AI-focused tools. Requirements listed in the post include experience building or improving ML models and AI/ML workflows; familiarity with LLMs, RAG, and agentic AI; dataset preprocessing and analysis; production troubleshooting and collaboration; working knowledge of Python, Docker or Podman, Linux, and AWS; and at least six hours of daily overlap with U.S. Eastern time. The post notes a mission focus on helping libraries thrive and asks applicants to email a résumé to jobs@springshare.com.
+
+Original post and author: https://news.ycombinator.com/item?id=50737649

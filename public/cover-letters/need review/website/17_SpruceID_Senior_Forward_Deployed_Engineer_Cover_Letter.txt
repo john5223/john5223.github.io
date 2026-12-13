@@ -1,0 +1,14 @@
+Senior Forward Deployed Engineer — SpruceID
+
+Dear SpruceID team,
+
+SpruceID’s work on privacy-preserving identity infrastructure is compelling because it combines production systems, security, and dependable integrations with services people rely on. I have 14+ years of experience building and operating backend services, APIs, cloud infrastructure, and production deployments. My work includes Python and Go services, PostgreSQL, AWS/GCP/Azure, Terraform, Docker, Kubernetes, and CI/CD. At LEXSO, I implemented cross-service Keycloak/JWT authentication and authorization with JWKS caching, replay protection, audit logging, and trusted account linking; at Red Knight, I deployed and supported Kubernetes services in disconnected environments and built deployment automation.
+
+I’m comfortable taking an ambiguous technical need through design, integration, testing, rollout, and troubleshooting, and working across engineering and product teams to resolve constraints. My recent work has primarily been internal/product engineering rather than forward deployment directly with government customers, and I have not built verifiable-credential systems or production Rust applications; I would bring the backend, security, and operations foundation while learning those domain specifics.
+
+Best,
+John Curran
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223

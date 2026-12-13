@@ -1,0 +1,27 @@
+To: info@serendy.ai
+Subject: Backend — HN - John Curran
+
+Hello Serendy team,
+
+I’m interested in the Senior Backend Engineer contract because the role focuses on a new consumer product, PostgreSQL-backed partner feeds, and taking backend work through a real beta. I have 14+ years of experience building production Python and Go services, REST APIs, relational data models, ETL/integration workflows, and user-facing products. At Showroom Logic, I built distributed data ingestion and reporting systems with PostgreSQL/MySQL; at LEXSO, I delivered API integrations and validated import/export workflows; and I have operated Celery/Redis workers and production services.
+
+I’d be glad to discuss how that backend and integration experience could support the beta and launch. Before applying, I’d want to align on the expected weekly hours, the periods requiring daily availability, the compensation, and whether you can engage a contractor based in Texas.
+
+I found the role in Hacker News’ December “Who Is Hiring?” thread.
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Review notes — do not send below this line
+
+- **HN source:** https://news.ycombinator.com/item?id=50716606
+- **Application:** HN instructs applicants to email info@serendy.ai and put “Mobile” or “Backend” in the subject. Deadline listed as Dec. 22. No role-specific employer application page, detailed salary, or hiring-country policy was found in the HN post.
+- **Terms to confirm:** part-time freelance beginning Jan. 2027; potential longer-term half/full-time arrangement from July; founder expects one engineer to be reachable daily during the March–May beta. U.S. contractor eligibility, schedule availability, and compensation are not established. Do not send until personally confirmed.
+- **Fit:** backend APIs, PostgreSQL, integrations, ingestion, and production operations are supported. Supabase and consumer-app subscription/partner-feed experience are not specifically established.

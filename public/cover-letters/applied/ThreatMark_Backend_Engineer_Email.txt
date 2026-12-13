@@ -1,0 +1,36 @@
+APPLIED
+
+
+To: career@threatmark.com
+Subject: HN Who's Hiring — Backend Engineer — John Curran
+
+Hello ThreatMark team,
+
+I’m interested in the Backend Engineer opening. I’m a senior software and platform engineer with 14+ years of experience building Python services, APIs, data pipelines, and production systems. ThreatMark’s work on fraud detection is particularly compelling because I’ve built an independent market-analysis product and have worked on data-intensive systems and network anomaly-detection applications.
+
+My market-analysis and reporting application includes a Flask API, PostgreSQL data model, market-data collection, and Celery/Redis workers for parallel analysis. At Showroom Logic, I built distributed ETL and reporting systems; at JumpCloud, I worked with event pipelines using PostgreSQL, Kafka, and Snowflake. At Red Knight, I deployed Airflow and contributed workflows for machine-learning applications detecting network-traffic anomalies.
+
+My strongest hands-on languages are Python and Go, with additional C/C++ experience. I have not worked professionally in Rust, but I’m interested in learning it and can bring a strong foundation in backend engineering, distributed workflows, data systems, and production troubleshooting.
+
+My resume is available at [https://john5223.github.io/JohnCurranJr-Resume-2026.pdf](https://john5223.github.io/JohnCurranJr-Resume-2026.pdf). Portfolio: [https://john5223.github.io](https://john5223.github.io). GitHub: [https://github.com/john5223](https://github.com/john5223).
+Market analysis: https://john5223.github.io/patterns
+
+I’d welcome the opportunity to discuss how my backend and data-platform experience could contribute to ThreatMark’s fraud-detection systems.
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Original job post
+
+ThreatMark — Backend Engineer (Rust/Python)
+
+ThreatMark builds fraud-prevention products for banks in Europe and the U.S. The post described behavioral identity models based on mouse movement, keystroke timing, and device sensors, plus cyber-threat detection using device browsers and sandboxes. Its systems handle petabyte-scale data and provide real-time risk scoring for authentication and authorization.
+
+The backend opening focuses on a low-latency stream-processing engine, rewriting Python microservices in Rust, and building new detection features. The stated stack includes Python, TypeScript, Rust, Redis, PostgreSQL, AWS, and Terraform.
+
+Application: Email career@threatmark.com with subject “HN Who’s Hiring,” or use the company careers page: https://www.threatmark.com/careers/.
+
+Source: Hacker News “Who is Hiring?” November 2026 post.

@@ -1,0 +1,28 @@
+To: tim@braidfi.com
+Subject: HN – DevOps Engineer - John Curran
+
+Hello Tim,
+
+I’m interested in Braid’s DevOps Engineer role because it combines AWS infrastructure, network troubleshooting, release automation, and the reliability needs of payment systems. My background includes 14+ years across platform and software engineering, with Terraform, Kubernetes, Linux, Python/Go, CI/CD, production support, and hands-on network infrastructure. At Red Knight, I troubleshot a spanning-tree setup failure across hardware and services; at ManTech, I configured switching, packet-routing infrastructure, firewalls, VPN access, and high-throughput traffic capture for production test environments.
+
+A network problem I tracked down was trying to figure out how to automate switch configurations for a new hardware kit without causing a spanning tree loop before the firewall is configured and connected to the switch.
+
+I found the opening through Hacker News. I’m based in San Antonio, TX, USA.
+
+Resume: https://john5223.github.io/JohnCurranJr-Resume-2026.pdf
+Portfolio: https://john5223.github.io
+GitHub: https://github.com/john5223
+
+Best,
+John Curran
+curran736@gmail.com
+
+-------------------
+
+Review notes — do not send below this line
+
+- **HN post:** https://news.ycombinator.com/item?id=50716606
+- **Employer:** https://www.braidfi.com/ (company site; a role-specific employer/ATS page was not independently located).
+- **Checked:** December 9, 2026. HN says full-time, remote U.S., $110K–$135K plus equity, U.S. work authorization required and no visa sponsorship. Email résumé to tim@braidfi.com with the exact subject above and include a few sentences about a network or AWS issue diagnosed.
+- **Fit/gaps:** networking, Terraform, Linux, CI/CD, Python/Go, AWS, monitoring/production operations are relevant. Production CloudFormation is an explicit must-have but is not documented. The job includes on-call and controls supporting SOC 1/2; confirm the role remains open and do not claim CloudFormation or audit ownership.
+- **Required before sending:** replace the bracketed passage with actual details/outcome of the spanning-tree failure. If those details cannot be recalled, choose a different documented AWS/network incident and describe only what was done.
